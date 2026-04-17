@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+
+  <!-- Startseite / Hauptseite -->
+  <url>
+    <loc>https://www.dachdeckermeister-schubert.de/</loc>
+    <lastmod>2026-04-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+
+    <!-- Bild-Sitemap: Projektfotos für Google Bilder -->
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1632778149955-e80f8ceca2e8?w=1200&amp;auto=format&amp;fit=crop&amp;q=80</image:loc>
+      <image:title>Schieferdeckung – Neueindeckung Steildach durch Schubert GbR Wuppertal</image:title>
+      <image:caption>Hochwertige Neueindeckung mit Naturschiefer – Dachdeckermeister Schubert, Wuppertal</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1626802631769-4f6f30a88dc6?w=1200&amp;auto=format&amp;fit=crop&amp;q=80</image:loc>
+      <image:title>Flachdachabdichtung mit Flüssigkunststoff – Schubert GbR Wuppertal</image:title>
+      <image:caption>Professionelle Flachdachabdichtung – Dauerhafter Schutz für Flachdächer und Terrassen</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=1200&amp;auto=format&amp;fit=crop&amp;q=80</image:loc>
+      <image:title>Dachgaube mit Naturschiefer – Schubert GbR Wuppertal</image:title>
+      <image:caption>Dachgaube neu eingedeckt mit hochwertigem Naturschiefer</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=1200&amp;auto=format&amp;fit=crop&amp;q=80</image:loc>
+      <image:title>Vinylit-Paneelfassade – Fassadenbau Schubert GbR Wuppertal</image:title>
+      <image:caption>Moderne Fassadenverkleidung mit Vinylit-Paneelen für nachhaltigen Wetterschutz</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1200&amp;auto=format&amp;fit=crop&amp;q=80</image:loc>
+      <image:title>Komplette Dachsanierung Wuppertal – Schubert GbR</image:title>
+      <image:caption>Von der Planung bis zur schlüsselfertigen Übergabe – Dachsanierung in Wuppertal</image:caption>
+    </image:image>
+  </url>
+
+</urlset>

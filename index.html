@@ -1,0 +1,4206 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dachdeckermeister Schubert – Fachmann für Ihr Dach | Wuppertal</title>
+  <meta name="description" content="Schubert GbR – Ihr Dachdeckermeisterbetrieb in Wuppertal. Steildach, Flachdach, Fassadenbau, Klempnerarbeiten. Kostenlose Vor-Ort-Besichtigung." />
+
+  <!-- SEO: Canonical & Robots -->
+  <link rel="canonical" href="https://www.dachdeckermeister-schubert.de/" />
+  <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml" />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+  <meta name="author" content="Schubert GbR – Dachdeckermeisterbetrieb Wuppertal" />
+
+  <!-- SEO: Geo / Lokale Relevanz -->
+  <meta name="geo.region" content="DE-NW" />
+  <meta name="geo.placename" content="Wuppertal" />
+  <meta name="geo.position" content="51.2653;7.2203" />
+  <meta name="ICBM" content="51.2653, 7.2203" />
+
+  <!-- Open Graph (Facebook, LinkedIn, WhatsApp …) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.dachdeckermeister-schubert.de/" />
+  <meta property="og:title" content="Dachdeckermeister Schubert – Fachmann für Ihr Dach | Wuppertal" />
+  <meta property="og:description" content="Schubert GbR – Meisterbetrieb in Wuppertal seit 20+ Jahren. Steildach, Flachdach, Fassade, Klempner, Notdienst. Kostenlose Vor-Ort-Besichtigung." />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=1200&auto=format&fit=crop&q=80" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="de_DE" />
+  <meta property="og:site_name" content="Schubert GbR – Dachdeckermeisterbetrieb" />
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Dachdeckermeister Schubert – Fachmann für Ihr Dach | Wuppertal" />
+  <meta name="twitter:description" content="Meisterbetrieb in Wuppertal seit 20+ Jahren. Steildach, Flachdach, Fassade, Klempner, Notdienst. ☎ 0202 / 628133" />
+  <meta name="twitter:image" content="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=1200&auto=format&fit=crop&q=80" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Three.js CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+  <style>
+    /* ==========================================
+       CSS CUSTOM PROPERTIES
+    ========================================== */
+    :root {
+      --clr-primary:     #E85D04;
+      --clr-primary-lt:  #FB923C;
+      --clr-primary-dk:  #C2410C;
+      --clr-sky:         #0EA5E9;
+      --clr-sky-lt:      #BAE6FD;
+      --clr-dark:        #0F172A;
+      --clr-slate:       #1E293B;
+      --clr-muted:       #64748B;
+      --clr-light:       #F8FAFC;
+      --clr-card:        #FFFFFF;
+      --clr-border:      #E2E8F0;
+      --clr-success:     #22C55E;
+
+      --font-head: 'Poppins', sans-serif;
+      --font-body: 'Inter', sans-serif;
+
+      --radius-sm:  8px;
+      --radius-md:  16px;
+      --radius-lg:  24px;
+      --radius-xl:  32px;
+
+      --shadow-sm:  0 1px 3px rgba(0,0,0,.08), 0 1px 2px rgba(0,0,0,.06);
+      --shadow-md:  0 4px 16px rgba(0,0,0,.10);
+      --shadow-lg:  0 12px 40px rgba(0,0,0,.14);
+      --shadow-xl:  0 24px 64px rgba(0,0,0,.18);
+
+      --transition: all .35s cubic-bezier(.4,0,.2,1);
+    }
+
+    /* ==========================================
+       RESET & BASE
+    ========================================== */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; font-size: 16px; }
+    body {
+      font-family: var(--font-body);
+      color: var(--clr-slate);
+      background: var(--clr-light);
+      overflow-x: hidden;
+      line-height: 1.6;
+    }
+    img { max-width: 100%; display: block; }
+    a { text-decoration: none; color: inherit; }
+    ul { list-style: none; }
+
+    /* ==========================================
+       SCROLLBAR
+    ========================================== */
+    ::-webkit-scrollbar { width: 6px; }
+    ::-webkit-scrollbar-track { background: var(--clr-light); }
+    ::-webkit-scrollbar-thumb { background: var(--clr-primary); border-radius: 3px; }
+
+    /* ==========================================
+       NAVIGATION
+    ========================================== */
+    .nav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 1000;
+      padding: 0 48px;
+      height: 72px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      transition: var(--transition);
+    }
+    .nav.scrolled {
+      background: rgba(255,255,255,.95);
+      backdrop-filter: blur(20px);
+      box-shadow: var(--shadow-md);
+    }
+    .nav-logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-family: var(--font-head);
+      font-weight: 700;
+      font-size: 1.1rem;
+      color: var(--clr-dark);
+    }
+    .nav-logo-icon {
+      width: 44px; height: 44px;
+      background: linear-gradient(135deg, var(--clr-primary), var(--clr-primary-lt));
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      font-size: 1.4rem;
+    }
+    .nav-links {
+      display: flex;
+      gap: 36px;
+      align-items: center;
+    }
+    .nav-links a {
+      font-size: .9rem;
+      font-weight: 500;
+      color: var(--clr-slate);
+      position: relative;
+      transition: color .2s;
+    }
+    .nav-links a::after {
+      content: '';
+      position: absolute;
+      bottom: -4px; left: 0; right: 0;
+      height: 2px;
+      background: var(--clr-primary);
+      transform: scaleX(0);
+      transition: transform .25s ease;
+    }
+    .nav-links a:hover { color: var(--clr-primary); }
+    .nav-links a:hover::after { transform: scaleX(1); }
+    .nav-cta {
+      background: var(--clr-primary);
+      color: #fff !important;
+      padding: 10px 24px;
+      border-radius: 100px;
+      font-weight: 600 !important;
+      transition: var(--transition) !important;
+      box-shadow: 0 4px 16px rgba(232,93,4,.35);
+    }
+    .nav-cta::after { display: none !important; }
+    .nav-cta:hover {
+      background: var(--clr-primary-dk) !important;
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px rgba(232,93,4,.45) !important;
+    }
+    .nav-hamburger {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      cursor: pointer;
+      padding: 8px;
+    }
+    .nav-hamburger span {
+      display: block;
+      width: 24px; height: 2px;
+      background: var(--clr-slate);
+      border-radius: 2px;
+      transition: var(--transition);
+    }
+
+    /* ==========================================
+       HERO – PARALLAX + THREE.JS
+    ========================================== */
+    #hero {
+      position: relative;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+      background: linear-gradient(135deg, #0C1445 0%, #1a3a6e 35%, #0EA5E9 75%, #38BDF8 100%);
+    }
+    #hero-canvas {
+      position: absolute;
+      inset: 0;
+      width: 100%; height: 100%;
+      pointer-events: none;
+    }
+    .hero-parallax-bg {
+      position: absolute;
+      inset: 0;
+      background: url('https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=1600&auto=format&fit=crop&q=80') center/cover no-repeat;
+      transform: translateY(0);
+      will-change: transform;
+      opacity: .18;
+    }
+    .hero-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg,
+        rgba(12,20,69,.92) 0%,
+        rgba(14,165,233,.60) 60%,
+        rgba(56,189,248,.30) 100%);
+    }
+    .hero-content {
+      position: relative;
+      z-index: 10;
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 48px;
+      padding-top: 80px;
+    }
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255,255,255,.15);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255,255,255,.25);
+      color: #fff;
+      padding: 8px 20px;
+      border-radius: 100px;
+      font-size: .85rem;
+      font-weight: 500;
+      margin-bottom: 28px;
+      animation: fadeSlideUp .8s ease both;
+    }
+    .hero-badge-dot {
+      width: 8px; height: 8px;
+      background: var(--clr-primary-lt);
+      border-radius: 50%;
+      animation: pulse 2s ease infinite;
+    }
+    @keyframes pulse {
+      0%,100% { opacity: 1; transform: scale(1); }
+      50%      { opacity: .5; transform: scale(1.4); }
+    }
+    .hero-headline {
+      font-family: var(--font-head);
+      font-size: clamp(2.6rem, 6vw, 5rem);
+      font-weight: 900;
+      color: #fff;
+      line-height: 1.1;
+      letter-spacing: -.02em;
+      max-width: 780px;
+      margin-bottom: 24px;
+      animation: fadeSlideUp .8s .15s ease both;
+    }
+    .hero-headline span {
+      background: linear-gradient(90deg, var(--clr-primary-lt), #FDE68A);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    .hero-sub {
+      font-size: 1.15rem;
+      color: rgba(255,255,255,.82);
+      max-width: 560px;
+      margin-bottom: 44px;
+      line-height: 1.75;
+      animation: fadeSlideUp .8s .3s ease both;
+    }
+    .hero-actions {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+      justify-content: center;
+      animation: fadeSlideUp .8s .45s ease both;
+    }
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--clr-primary);
+      color: #fff;
+      padding: 16px 36px;
+      border-radius: 100px;
+      font-family: var(--font-head);
+      font-weight: 600;
+      font-size: 1rem;
+      box-shadow: 0 8px 32px rgba(232,93,4,.45);
+      transition: var(--transition);
+      cursor: pointer;
+      border: none;
+    }
+    .btn-primary:hover {
+      background: var(--clr-primary-dk);
+      transform: translateY(-3px);
+      box-shadow: 0 16px 48px rgba(232,93,4,.55);
+    }
+    .btn-outline {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: rgba(255,255,255,.12);
+      backdrop-filter: blur(10px);
+      color: #fff;
+      padding: 16px 36px;
+      border-radius: 100px;
+      font-family: var(--font-head);
+      font-weight: 600;
+      font-size: 1rem;
+      border: 1.5px solid rgba(255,255,255,.35);
+      transition: var(--transition);
+      cursor: pointer;
+    }
+    .btn-outline:hover {
+      background: rgba(255,255,255,.22);
+      transform: translateY(-3px);
+    }
+    .hero-stats {
+      display: flex;
+      gap: 24px;
+      margin-top: 48px;
+      justify-content: center;
+      animation: fadeSlideUp .8s .6s ease both;
+    }
+    .stat-card {
+      background: rgba(255,255,255,.12);
+      backdrop-filter: blur(16px);
+      border: 1px solid rgba(255,255,255,.2);
+      border-radius: var(--radius-md);
+      padding: 20px 28px;
+      text-align: center;
+      color: #fff;
+      transition: var(--transition);
+    }
+    .stat-card:hover { transform: translateY(-4px) scale(1.02); }
+    .stat-card .num {
+      font-family: var(--font-head);
+      font-size: 2rem;
+      font-weight: 800;
+      color: var(--clr-primary-lt);
+      line-height: 1;
+    }
+    .stat-card .lbl {
+      font-size: .78rem;
+      opacity: .75;
+      margin-top: 4px;
+    }
+    .hero-scroll-hint {
+      position: absolute;
+      bottom: 32px; left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      color: rgba(255,255,255,.6);
+      font-size: .75rem;
+      animation: fadeSlideUp .8s .9s ease both;
+    }
+    .scroll-arrow {
+      width: 24px; height: 24px;
+      border-right: 2px solid rgba(255,255,255,.5);
+      border-bottom: 2px solid rgba(255,255,255,.5);
+      transform: rotate(45deg);
+      animation: bounce 1.8s ease infinite;
+    }
+    @keyframes bounce {
+      0%,100% { transform: rotate(45deg) translateY(0); }
+      50%      { transform: rotate(45deg) translateY(6px); }
+    }
+    @keyframes fadeSlideUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    /* ==========================================
+       SECTION UTILS
+    ========================================== */
+    section { position: relative; }
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 48px;
+    }
+    .section-pad { padding: 100px 0; }
+    .section-pad-sm { padding: 60px 0; }
+
+    .section-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: .8rem;
+      font-weight: 700;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      color: var(--clr-primary);
+      margin-bottom: 12px;
+    }
+    .section-label::before {
+      content: '';
+      display: block;
+      width: 28px; height: 2px;
+      background: var(--clr-primary);
+      border-radius: 2px;
+    }
+    .section-title {
+      font-family: var(--font-head);
+      font-size: clamp(1.8rem, 3.5vw, 2.8rem);
+      font-weight: 800;
+      color: var(--clr-dark);
+      line-height: 1.2;
+      letter-spacing: -.02em;
+      margin-bottom: 16px;
+    }
+    .section-title span { color: var(--clr-primary); }
+    .section-sub {
+      font-size: 1.05rem;
+      color: var(--clr-muted);
+      max-width: 600px;
+      line-height: 1.75;
+    }
+
+    /* Reveal animations – 4 directional variants */
+    .reveal,
+    .reveal-left,
+    .reveal-right,
+    .reveal-scale {
+      opacity: 0;
+      transition: opacity .75s cubic-bezier(.22,1,.36,1),
+                  transform .75s cubic-bezier(.22,1,.36,1);
+    }
+    .reveal        { transform: translateY(52px); }
+    .reveal-left   { transform: translateX(-60px); }
+    .reveal-right  { transform: translateX(60px); }
+    .reveal-scale  { transform: scale(0.86) translateY(20px); }
+    .reveal.visible,
+    .reveal-left.visible,
+    .reveal-right.visible,
+    .reveal-scale.visible {
+      opacity: 1;
+      transform: none;
+    }
+    .reveal-delay-1 { transition-delay: .10s; }
+    .reveal-delay-2 { transition-delay: .22s; }
+    .reveal-delay-3 { transition-delay: .34s; }
+    .reveal-delay-4 { transition-delay: .46s; }
+    .reveal-delay-5 { transition-delay: .58s; }
+
+    /* ==========================================
+       ZUKUNFTSWEISEND STRIP
+    ========================================== */
+    #zukunft {
+      background: linear-gradient(135deg, #0C1445 0%, #1a3a6e 60%, #1e4e8c 100%);
+      padding: 80px 0;
+      overflow: hidden;
+    }
+    .zukunft-inner {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 80px;
+      align-items: center;
+    }
+    .zukunft-text .section-label { color: var(--clr-sky); }
+    .zukunft-text .section-label::before { background: var(--clr-sky); }
+    .zukunft-text .section-title { color: #fff; }
+    .zukunft-text .section-sub { color: rgba(255,255,255,.72); max-width: 480px; }
+    .zukunft-features {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      margin-top: 36px;
+    }
+    .zukunft-feat {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+      color: rgba(255,255,255,.88);
+    }
+    .zukunft-feat-icon {
+      width: 48px; height: 48px;
+      min-width: 48px;
+      background: rgba(14,165,233,.2);
+      border: 1px solid rgba(14,165,233,.3);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.4rem;
+    }
+    .zukunft-feat-title {
+      font-family: var(--font-head);
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+    .zukunft-feat-desc { font-size: .9rem; opacity: .7; }
+    .zukunft-visual {
+      position: relative;
+    }
+    .zukunft-card-3d {
+      background: rgba(255,255,255,.07);
+      backdrop-filter: blur(16px);
+      border: 1px solid rgba(255,255,255,.12);
+      border-radius: var(--radius-xl);
+      padding: 40px;
+      transform: perspective(1000px) rotateY(-6deg) rotateX(3deg);
+      transition: transform .5s ease;
+    }
+    .zukunft-card-3d:hover {
+      transform: perspective(1000px) rotateY(0deg) rotateX(0deg);
+    }
+    .zukunft-card-items { display: flex; flex-direction: column; gap: 16px; }
+    .zcitem {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: rgba(255,255,255,.06);
+      border-radius: var(--radius-sm);
+      padding: 14px 20px;
+      color: #fff;
+      font-size: .9rem;
+    }
+    .zcitem-dot { width: 8px; height: 8px; border-radius: 50%; }
+    .dot-green { background: #22C55E; }
+    .dot-orange { background: var(--clr-primary-lt); }
+    .dot-blue { background: var(--clr-sky); }
+    .zcitem-bar {
+      height: 6px;
+      background: rgba(255,255,255,.1);
+      border-radius: 3px;
+      overflow: hidden;
+      margin-top: 4px;
+    }
+    .zcitem-bar-fill {
+      height: 100%;
+      border-radius: 3px;
+      animation: growBar 2s 1s ease both;
+    }
+    @keyframes growBar {
+      from { width: 0; }
+    }
+    .zukunft-card-title {
+      font-family: var(--font-head);
+      font-weight: 700;
+      font-size: 1.1rem;
+      color: #fff;
+      margin-bottom: 24px;
+    }
+    .zukunft-card-items-wrap { display: flex; flex-direction: column; gap: 12px; }
+    .zci-row { display: flex; flex-direction: column; gap: 6px; }
+    .zci-label { display: flex; justify-content: space-between; align-items: center; }
+    .zci-name { font-size: .85rem; color: rgba(255,255,255,.8); }
+    .zci-pct { font-size: .75rem; color: rgba(255,255,255,.5); }
+
+    /* ==========================================
+       ÜBER UNS
+    ========================================== */
+    #ueber-uns {
+      background: #fff;
+    }
+    .ueber-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 80px;
+      align-items: center;
+    }
+    .ueber-img-wrap {
+      position: relative;
+    }
+    .ueber-img-main {
+      width: 100%;
+      aspect-ratio: 4/3;
+      border-radius: var(--radius-xl);
+      overflow: hidden;
+      box-shadow: var(--shadow-xl);
+    }
+    .ueber-img-main img {
+      width: 100%; height: 100%;
+      object-fit: cover;
+      transition: transform .6s ease;
+    }
+    .ueber-img-main:hover img { transform: scale(1.04); }
+    .ueber-img-badge {
+      position: absolute;
+      bottom: -20px; right: -20px;
+      background: var(--clr-primary);
+      color: #fff;
+      border-radius: var(--radius-md);
+      padding: 20px 24px;
+      box-shadow: 0 8px 32px rgba(232,93,4,.45);
+      text-align: center;
+    }
+    .ueber-img-badge .big { font-family: var(--font-head); font-size: 2.2rem; font-weight: 900; }
+    .ueber-img-badge .sml { font-size: .78rem; opacity: .85; }
+    .ueber-img-accent {
+      position: absolute;
+      top: -16px; left: -16px;
+      width: 80px; height: 80px;
+      background: linear-gradient(135deg, var(--clr-sky-lt), var(--clr-sky));
+      border-radius: 50%;
+      opacity: .4;
+      z-index: -1;
+    }
+    .ueber-text .section-sub { margin-bottom: 32px; }
+    .ueber-values {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+    .ueber-val {
+      background: var(--clr-light);
+      border-radius: var(--radius-md);
+      padding: 20px;
+      border: 1px solid var(--clr-border);
+      transition: var(--transition);
+    }
+    .ueber-val:hover {
+      border-color: var(--clr-primary);
+      box-shadow: 0 4px 24px rgba(232,93,4,.12);
+      transform: translateY(-2px);
+    }
+    .ueber-val-icon { font-size: 1.6rem; margin-bottom: 8px; }
+    .ueber-val-title {
+      font-family: var(--font-head);
+      font-weight: 600;
+      font-size: .95rem;
+      margin-bottom: 4px;
+      color: var(--clr-dark);
+    }
+    .ueber-val-desc { font-size: .83rem; color: var(--clr-muted); }
+
+    /* ==========================================
+       DIE FIRMA – CAROUSEL
+    ========================================== */
+    #firma {
+      background: var(--clr-light);
+    }
+    .firma-header {
+      text-align: center;
+      margin-bottom: 56px;
+    }
+    .firma-header .section-label { justify-content: center; }
+    .firma-header .section-label::before { display: none; }
+    .firma-header .section-label::after {
+      content: '';
+      display: block;
+      width: 28px; height: 2px;
+      background: var(--clr-primary);
+      border-radius: 2px;
+    }
+    .firma-header .section-sub { margin: 0 auto; }
+    .carousel-wrap {
+      position: relative;
+      overflow: hidden;
+      border-radius: var(--radius-xl);
+      box-shadow: var(--shadow-xl);
+    }
+    .carousel-track {
+      display: flex;
+      transition: transform .55s cubic-bezier(.4,0,.2,1);
+    }
+    .carousel-slide {
+      min-width: 100%;
+      aspect-ratio: 16/7;
+      position: relative;
+      overflow: hidden;
+    }
+    .carousel-slide-img {
+      width: 100%; height: 100%;
+      object-fit: cover;
+      transition: transform 8s ease;
+    }
+    .carousel-slide-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(0,0,0,.6) 0%, transparent 55%);
+    }
+    .carousel-caption {
+      position: absolute;
+      bottom: 36px; left: 48px;
+      color: #fff;
+    }
+    .carousel-caption h3 {
+      font-family: var(--font-head);
+      font-size: 1.6rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+    .carousel-caption p { font-size: .95rem; opacity: .85; }
+    .carousel-prev, .carousel-next {
+      position: absolute;
+      top: 50%; transform: translateY(-50%);
+      width: 52px; height: 52px;
+      background: rgba(255,255,255,.9);
+      backdrop-filter: blur(10px);
+      border: none;
+      border-radius: 50%;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.1rem;
+      color: var(--clr-dark);
+      box-shadow: var(--shadow-md);
+      transition: var(--transition);
+      z-index: 10;
+    }
+    .carousel-prev { left: 20px; }
+    .carousel-next { right: 20px; }
+    .carousel-prev:hover, .carousel-next:hover {
+      background: var(--clr-primary);
+      color: #fff;
+      transform: translateY(-50%) scale(1.08);
+    }
+    .carousel-dots {
+      position: absolute;
+      bottom: 20px; right: 48px;
+      display: flex;
+      gap: 8px;
+    }
+    .c-dot {
+      width: 8px; height: 8px;
+      background: rgba(255,255,255,.5);
+      border-radius: 50%;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+    .c-dot.active {
+      background: #fff;
+      width: 24px;
+      border-radius: 4px;
+    }
+    .firma-info-strip {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+      margin-top: 40px;
+    }
+    .info-box {
+      background: #fff;
+      border-radius: var(--radius-md);
+      padding: 28px 24px;
+      border: 1px solid var(--clr-border);
+      text-align: center;
+      transition: var(--transition);
+    }
+    .info-box:hover {
+      border-color: var(--clr-primary);
+      box-shadow: var(--shadow-md);
+      transform: translateY(-4px);
+    }
+    .info-box-icon {
+      font-size: 2rem;
+      margin-bottom: 12px;
+    }
+    .info-box-title {
+      font-family: var(--font-head);
+      font-weight: 700;
+      color: var(--clr-dark);
+      font-size: 1rem;
+      margin-bottom: 6px;
+    }
+    .info-box-desc { font-size: .85rem; color: var(--clr-muted); }
+
+    /* ==========================================
+       LEISTUNGEN – KACHELN
+    ========================================== */
+    #leistungen {
+      background: var(--clr-dark);
+      overflow: hidden;
+    }
+    #leistungen::before {
+      content: '';
+      position: absolute;
+      top: -200px; right: -200px;
+      width: 600px; height: 600px;
+      background: radial-gradient(circle, rgba(232,93,4,.15) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    .leistungen-header {
+      text-align: center;
+      margin-bottom: 60px;
+    }
+    .leistungen-header .section-label { color: var(--clr-primary-lt); justify-content: center; }
+    .leistungen-header .section-label::before { display: none; }
+    .leistungen-header .section-label::after {
+      content: '';
+      display: block;
+      width: 28px; height: 2px;
+      background: var(--clr-primary-lt);
+      border-radius: 2px;
+    }
+    .leistungen-header .section-title { color: #fff; }
+    .leistungen-header .section-sub { color: rgba(255,255,255,.6); margin: 0 auto; }
+    .leistungen-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+    }
+    .leistung-card {
+      position: relative;
+      background: rgba(255,255,255,.04);
+      border: 1px solid rgba(255,255,255,.08);
+      border-radius: var(--radius-lg);
+      padding: 36px 28px;
+      cursor: pointer;
+      transition: var(--transition);
+      overflow: hidden;
+      transform-style: preserve-3d;
+      perspective: 1000px;
+    }
+    .leistung-card::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, var(--clr-primary), var(--clr-sky));
+      opacity: 0;
+      transition: opacity .4s ease;
+      border-radius: var(--radius-lg);
+    }
+    .leistung-card:hover {
+      border-color: var(--clr-primary);
+      transform: translateY(-8px) rotateX(3deg);
+      box-shadow: 0 20px 60px rgba(232,93,4,.25);
+    }
+    .leistung-card:hover::before { opacity: .12; }
+    .leistung-card-icon {
+      width: 64px; height: 64px;
+      background: rgba(232,93,4,.15);
+      border: 1px solid rgba(232,93,4,.25);
+      border-radius: var(--radius-md);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.8rem;
+      margin-bottom: 20px;
+      transition: var(--transition);
+    }
+    .leistung-card:hover .leistung-card-icon {
+      background: var(--clr-primary);
+      transform: scale(1.1) rotate(-5deg);
+    }
+    .leistung-card-title {
+      font-family: var(--font-head);
+      font-weight: 700;
+      color: #fff;
+      font-size: 1.05rem;
+      margin-bottom: 10px;
+    }
+    .leistung-card-desc {
+      font-size: .88rem;
+      color: rgba(255,255,255,.55);
+      line-height: 1.65;
+    }
+    .leistung-card-arrow {
+      position: absolute;
+      bottom: 24px; right: 24px;
+      width: 36px; height: 36px;
+      background: rgba(232,93,4,.15);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--clr-primary-lt);
+      font-size: 1rem;
+      transition: var(--transition);
+    }
+    .leistung-card:hover .leistung-card-arrow {
+      background: var(--clr-primary);
+      color: #fff;
+      transform: rotate(45deg);
+    }
+    .leistungen-cta {
+      text-align: center;
+      margin-top: 52px;
+    }
+
+    /* ==========================================
+       TECHNIK / AUSSTATTUNG
+    ========================================== */
+    #technik {
+      background: #fff;
+    }
+    .technik-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 80px;
+      align-items: center;
+    }
+    .technik-list {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      margin-top: 36px;
+    }
+    .technik-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+      padding: 20px;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--clr-border);
+      transition: var(--transition);
+      cursor: default;
+    }
+    .technik-item:hover {
+      border-color: var(--clr-sky);
+      background: rgba(14,165,233,.04);
+      transform: translateX(6px);
+      box-shadow: var(--shadow-sm);
+    }
+    .technik-item-icon {
+      width: 52px; height: 52px;
+      min-width: 52px;
+      background: linear-gradient(135deg, var(--clr-sky-lt), rgba(14,165,233,.2));
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.5rem;
+    }
+    .technik-item-title {
+      font-family: var(--font-head);
+      font-weight: 600;
+      color: var(--clr-dark);
+      margin-bottom: 4px;
+    }
+    .technik-item-desc { font-size: .88rem; color: var(--clr-muted); }
+    .technik-visual {
+      position: relative;
+    }
+    .technik-3d-card {
+      background: linear-gradient(135deg, #0C1445, #1a3a6e);
+      border-radius: var(--radius-xl);
+      padding: 48px;
+      color: #fff;
+      transform: perspective(1000px) rotateY(6deg) rotateX(-3deg);
+      transition: transform .5s ease;
+      box-shadow: var(--shadow-xl);
+    }
+    .technik-3d-card:hover {
+      transform: perspective(1000px) rotateY(0deg) rotateX(0deg);
+    }
+    .t3d-header {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 32px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid rgba(255,255,255,.12);
+    }
+    .t3d-logo {
+      width: 52px; height: 52px;
+      background: linear-gradient(135deg, var(--clr-primary), var(--clr-primary-lt));
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.6rem;
+    }
+    .t3d-title {
+      font-family: var(--font-head);
+      font-weight: 700;
+      font-size: 1.1rem;
+    }
+    .t3d-sub { font-size: .8rem; opacity: .6; }
+    .t3d-items { display: flex; flex-direction: column; gap: 14px; }
+    .t3d-item {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      background: rgba(255,255,255,.06);
+      border-radius: 10px;
+      padding: 14px 18px;
+      font-size: .9rem;
+    }
+    .t3d-check {
+      width: 24px; height: 24px;
+      min-width: 24px;
+      background: rgba(34,197,94,.2);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: .75rem;
+      color: #22C55E;
+    }
+
+    /* ==========================================
+       KONTAKT
+    ========================================== */
+    #kontakt {
+      background: var(--clr-light);
+      overflow: hidden;
+    }
+    #kontakt::before {
+      content: '';
+      position: absolute;
+      bottom: -200px; left: -200px;
+      width: 600px; height: 600px;
+      background: radial-gradient(circle, rgba(14,165,233,.1) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    .kontakt-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.6fr;
+      gap: 64px;
+      align-items: start;
+    }
+    .kontakt-info { padding-top: 12px; }
+    .kontakt-info .section-sub { margin-bottom: 40px; }
+    .kontakt-details { display: flex; flex-direction: column; gap: 20px; }
+    .k-detail {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+    }
+    .k-detail-icon {
+      width: 48px; height: 48px;
+      min-width: 48px;
+      background: linear-gradient(135deg, var(--clr-primary), var(--clr-primary-lt));
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      font-size: 1.2rem;
+    }
+    .k-detail-title {
+      font-family: var(--font-head);
+      font-weight: 600;
+      font-size: .95rem;
+      margin-bottom: 2px;
+      color: var(--clr-dark);
+    }
+    .k-detail-val { font-size: .9rem; color: var(--clr-muted); }
+    .k-detail-val a { color: var(--clr-primary); }
+    .kontakt-form-wrap {
+      background: #fff;
+      border-radius: var(--radius-xl);
+      padding: 48px;
+      box-shadow: var(--shadow-xl);
+      border: 1px solid var(--clr-border);
+    }
+    .form-title {
+      font-family: var(--font-head);
+      font-weight: 700;
+      font-size: 1.4rem;
+      color: var(--clr-dark);
+      margin-bottom: 32px;
+    }
+    .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+    .form-group { display: flex; flex-direction: column; gap: 8px; }
+    .form-group.full { grid-column: 1 / -1; }
+    .form-label {
+      font-size: .85rem;
+      font-weight: 600;
+      color: var(--clr-slate);
+    }
+    .form-label span { color: var(--clr-primary); }
+    .form-input, .form-select, .form-textarea {
+      width: 100%;
+      padding: 14px 18px;
+      border: 1.5px solid var(--clr-border);
+      border-radius: var(--radius-sm);
+      font-family: var(--font-body);
+      font-size: .95rem;
+      color: var(--clr-slate);
+      background: var(--clr-light);
+      transition: var(--transition);
+      outline: none;
+    }
+    .form-input:focus, .form-select:focus, .form-textarea:focus {
+      border-color: var(--clr-primary);
+      background: #fff;
+      box-shadow: 0 0 0 4px rgba(232,93,4,.1);
+    }
+    .form-textarea { resize: vertical; min-height: 120px; }
+    .form-select { cursor: pointer; appearance: none;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' fill='%2364748B' viewBox='0 0 16 16'%3E%3Cpath d='M7.247 11.14L2.451 5.658C1.885 5.013 2.345 4 3.204 4h9.592a1 1 0 0 1 .753 1.659l-4.796 5.48a1 1 0 0 1-1.506 0z'/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: right 16px center;
+      padding-right: 40px;
+    }
+    .upload-zone {
+      border: 2px dashed var(--clr-border);
+      border-radius: var(--radius-md);
+      padding: 32px;
+      text-align: center;
+      cursor: pointer;
+      transition: var(--transition);
+      background: var(--clr-light);
+    }
+    .upload-zone:hover, .upload-zone.dragover {
+      border-color: var(--clr-primary);
+      background: rgba(232,93,4,.04);
+    }
+    .upload-icon { font-size: 2rem; margin-bottom: 10px; }
+    .upload-title {
+      font-family: var(--font-head);
+      font-weight: 600;
+      font-size: .95rem;
+      color: var(--clr-slate);
+      margin-bottom: 4px;
+    }
+    .upload-sub { font-size: .8rem; color: var(--clr-muted); }
+    .upload-sub span { color: var(--clr-primary); font-weight: 600; cursor: pointer; }
+    .upload-input { display: none; }
+    .upload-files { display: flex; flex-direction: column; gap: 8px; margin-top: 12px; }
+    .upload-file-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: #fff;
+      border: 1px solid var(--clr-border);
+      border-radius: 8px;
+      padding: 10px 14px;
+      font-size: .85rem;
+    }
+    .upload-file-name { color: var(--clr-slate); }
+    .upload-file-remove {
+      background: none;
+      border: none;
+      color: var(--clr-muted);
+      cursor: pointer;
+      font-size: 1rem;
+      padding: 2px 6px;
+      border-radius: 4px;
+      transition: var(--transition);
+    }
+    .upload-file-remove:hover { color: #ef4444; background: rgba(239,68,68,.1); }
+    .form-check {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      grid-column: 1 / -1;
+    }
+    .form-check input[type="checkbox"] {
+      width: 18px; height: 18px; min-width: 18px;
+      accent-color: var(--clr-primary);
+      cursor: pointer;
+      margin-top: 2px;
+    }
+    .form-check label { font-size: .85rem; color: var(--clr-muted); }
+    .form-check label a { color: var(--clr-primary); }
+    .form-submit {
+      width: 100%;
+      padding: 18px;
+      background: linear-gradient(135deg, var(--clr-primary), var(--clr-primary-dk));
+      color: #fff;
+      border: none;
+      border-radius: var(--radius-md);
+      font-family: var(--font-head);
+      font-weight: 700;
+      font-size: 1.05rem;
+      cursor: pointer;
+      transition: var(--transition);
+      box-shadow: 0 8px 32px rgba(232,93,4,.35);
+      grid-column: 1 / -1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+    }
+    .form-submit:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 16px 48px rgba(232,93,4,.50);
+    }
+    .form-submit:active { transform: translateY(-1px); }
+    .form-success {
+      display: none;
+      text-align: center;
+      padding: 40px 20px;
+    }
+    .form-success-icon { font-size: 3.5rem; margin-bottom: 16px; }
+    .form-success h3 {
+      font-family: var(--font-head);
+      font-weight: 700;
+      font-size: 1.4rem;
+      color: var(--clr-dark);
+      margin-bottom: 8px;
+    }
+    .form-success p { color: var(--clr-muted); }
+
+    /* ==========================================
+       PARTNER
+    ========================================== */
+    #partner {
+      background: var(--clr-light);
+    }
+    .partner-header {
+      text-align: center;
+      margin-bottom: 56px;
+    }
+    .partner-header .section-label { justify-content: center; }
+    .partner-header .section-label::before { display: none; }
+    .partner-header .section-label::after {
+      content: '';
+      display: block;
+      width: 28px; height: 2px;
+      background: var(--clr-primary);
+      border-radius: 2px;
+    }
+    .partner-header .section-sub { margin: 0 auto; }
+    .partner-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+    }
+    .partner-card {
+      background: #fff;
+      border: 1.5px solid var(--clr-border);
+      border-radius: var(--radius-lg);
+      padding: 36px 28px 28px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 0;
+      transition: var(--transition);
+      position: relative;
+      overflow: hidden;
+    }
+    .partner-card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, var(--clr-primary), var(--clr-sky));
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform .4s ease;
+    }
+    .partner-card:hover {
+      border-color: transparent;
+      box-shadow: var(--shadow-lg);
+      transform: translateY(-6px);
+    }
+    .partner-card:hover::before { transform: scaleX(1); }
+    .partner-icon {
+      width: 72px; height: 72px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2rem;
+      margin-bottom: 20px;
+      transition: var(--transition);
+    }
+    .partner-card:hover .partner-icon { transform: scale(1.12) rotate(-6deg); }
+    .partner-icon-1 { background: linear-gradient(135deg, #dbeafe, #bfdbfe); }
+    .partner-icon-2 { background: linear-gradient(135deg, #fef9c3, #fde68a); }
+    .partner-icon-3 { background: linear-gradient(135deg, #dcfce7, #bbf7d0); }
+    .partner-icon-4 { background: linear-gradient(135deg, #fce7f3, #fbcfe8); }
+    .partner-trade {
+      font-size: .72rem;
+      font-weight: 700;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      color: var(--clr-primary);
+      margin-bottom: 6px;
+    }
+    .partner-name {
+      font-family: var(--font-head);
+      font-weight: 700;
+      font-size: 1.05rem;
+      color: var(--clr-dark);
+      margin-bottom: 10px;
+    }
+    .partner-desc {
+      font-size: .85rem;
+      color: var(--clr-muted);
+      line-height: 1.65;
+      margin-bottom: 24px;
+      flex: 1;
+    }
+    .partner-divider {
+      width: 100%;
+      height: 1px;
+      background: var(--clr-border);
+      margin-bottom: 20px;
+    }
+    .partner-contact {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .partner-contact-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: .82rem;
+      color: var(--clr-muted);
+      justify-content: center;
+    }
+    .partner-contact-icon {
+      width: 22px; height: 22px;
+      min-width: 22px;
+      background: var(--clr-light);
+      border-radius: 6px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: .75rem;
+    }
+    .partner-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin-top: 16px;
+      padding: 10px 20px;
+      border: 1.5px solid var(--clr-border);
+      border-radius: 100px;
+      font-size: .82rem;
+      font-weight: 600;
+      color: var(--clr-slate);
+      transition: var(--transition);
+      width: 100%;
+      justify-content: center;
+    }
+    .partner-link:hover {
+      border-color: var(--clr-primary);
+      color: var(--clr-primary);
+      background: rgba(232,93,4,.04);
+    }
+    .partner-note {
+      text-align: center;
+      margin-top: 48px;
+      padding: 28px 36px;
+      background: linear-gradient(135deg, rgba(14,165,233,.06), rgba(232,93,4,.06));
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--clr-border);
+    }
+    .partner-note-text {
+      font-size: .95rem;
+      color: var(--clr-muted);
+      max-width: 640px;
+      margin: 0 auto;
+      line-height: 1.7;
+    }
+    .partner-note-text strong { color: var(--clr-slate); }
+    @media (max-width: 1024px) {
+      .partner-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 640px) {
+      .partner-grid { grid-template-columns: 1fr; }
+    }
+
+    /* ==========================================
+       FOOTER
+    ========================================== */
+    footer {
+      background: var(--clr-dark);
+      color: rgba(255,255,255,.65);
+      padding: 64px 0 32px;
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1fr;
+      gap: 48px;
+      padding-bottom: 48px;
+      border-bottom: 1px solid rgba(255,255,255,.08);
+      margin-bottom: 32px;
+    }
+    .footer-brand .nav-logo { margin-bottom: 16px; }
+    .footer-brand .nav-logo-icon { background: var(--clr-primary); }
+    .footer-brand p { font-size: .9rem; line-height: 1.7; max-width: 280px; }
+    .footer-col h4 {
+      font-family: var(--font-head);
+      font-weight: 600;
+      color: #fff;
+      margin-bottom: 16px;
+      font-size: .95rem;
+    }
+    .footer-col ul { display: flex; flex-direction: column; gap: 10px; }
+    .footer-col ul li a {
+      font-size: .88rem;
+      transition: color .2s;
+    }
+    .footer-col ul li a:hover { color: var(--clr-primary-lt); }
+    .footer-bottom {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: .82rem;
+    }
+    .footer-bottom-links { display: flex; gap: 24px; }
+    .footer-bottom-links a:hover { color: var(--clr-primary-lt); }
+
+    /* ==========================================
+       MOBILE MENU
+    ========================================== */
+    .mobile-menu {
+      position: fixed;
+      inset: 0;
+      background: rgba(255,255,255,.98);
+      backdrop-filter: blur(20px);
+      z-index: 999;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 32px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity .3s ease;
+    }
+    .mobile-menu.open { opacity: 1; pointer-events: all; }
+    .mobile-menu a {
+      font-family: var(--font-head);
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: var(--clr-dark);
+      transition: color .2s;
+    }
+    .mobile-menu a:hover { color: var(--clr-primary); }
+    .mobile-close {
+      position: absolute;
+      top: 24px; right: 24px;
+      background: none;
+      border: none;
+      font-size: 2rem;
+      cursor: pointer;
+      color: var(--clr-slate);
+    }
+
+    /* ==========================================
+       RESPONSIVE
+    ========================================== */
+    @media (max-width: 1024px) {
+      .container { padding: 0 32px; }
+      .nav { padding: 0 32px; }
+      .nav-links { gap: 20px; }
+      .leistungen-grid { grid-template-columns: repeat(2, 1fr); }
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+      .hero-stats { position: static; margin-top: 48px; flex-wrap: wrap; }
+      .hero-content { padding-bottom: 60px; }
+      .zukunft-inner, .ueber-grid, .technik-grid { grid-template-columns: 1fr; gap: 48px; }
+      .firma-info-strip { grid-template-columns: repeat(2, 1fr); }
+      .kontakt-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 768px) {
+      .nav-links { display: none; }
+      .nav-hamburger { display: flex; }
+      .hero-headline { font-size: 2.2rem; }
+      .hero-stats { gap: 12px; }
+      .stat-card { padding: 14px 20px; }
+      .stat-card .num { font-size: 1.5rem; }
+      .leistungen-grid { grid-template-columns: 1fr; }
+      .form-grid { grid-template-columns: 1fr; }
+      .kontakt-form-wrap { padding: 28px; }
+      .carousel-caption { left: 24px; bottom: 20px; }
+      .carousel-caption h3 { font-size: 1.1rem; }
+      .carousel-dots { right: 24px; }
+      .footer-grid { grid-template-columns: 1fr; gap: 32px; }
+      .footer-bottom { flex-direction: column; gap: 12px; text-align: center; }
+      .ueber-values { grid-template-columns: 1fr; }
+      .firma-info-strip { grid-template-columns: repeat(2, 1fr); }
+      .hero-actions { flex-direction: column; }
+      .btn-primary, .btn-outline { width: 100%; justify-content: center; }
+    }
+
+    /* ==========================================
+       KUNDENSTIMMEN / TESTIMONIALS
+    ========================================== */
+    #testimonials {
+      background: var(--clr-dark);
+      overflow: hidden;
+    }
+    #testimonials::before {
+      content: '';
+      position: absolute;
+      top: -180px; right: -180px;
+      width: 600px; height: 600px;
+      background: radial-gradient(circle, rgba(232,93,4,.10) 0%, transparent 65%);
+      pointer-events: none;
+    }
+    #testimonials::after {
+      content: '';
+      position: absolute;
+      bottom: -120px; left: -120px;
+      width: 500px; height: 500px;
+      background: radial-gradient(circle, rgba(14,165,233,.08) 0%, transparent 65%);
+      pointer-events: none;
+    }
+    .testimonials-header {
+      text-align: center;
+      margin-bottom: 48px;
+    }
+    .testimonials-header .section-label { color: var(--clr-primary-lt); justify-content: center; }
+    .testimonials-header .section-label::before { display: none; }
+    .testimonials-header .section-label::after {
+      content: '';
+      display: inline-block;
+      width: 28px; height: 2px;
+      background: var(--clr-primary-lt);
+      border-radius: 2px;
+      margin-left: 10px;
+      vertical-align: middle;
+    }
+    .testimonials-header .section-title { color: #fff; }
+    .testimonials-header .section-sub   { color: rgba(255,255,255,.6); margin: 0 auto; }
+    .rating-bar {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 24px;
+      flex-wrap: wrap;
+      margin-bottom: 56px;
+      padding: 20px 32px;
+      background: rgba(255,255,255,.04);
+      border: 1px solid rgba(255,255,255,.08);
+      border-radius: var(--radius-lg);
+    }
+    .rating-score {
+      font-family: var(--font-head);
+      font-size: 3rem;
+      font-weight: 800;
+      color: #fff;
+      line-height: 1;
+    }
+    .rating-stars { display: flex; flex-direction: column; gap: 4px; }
+    .rating-stars-row { display: flex; gap: 3px; font-size: 1.3rem; color: #FBBF24; }
+    .rating-count    { font-size: .8rem; color: rgba(255,255,255,.55); }
+    .rating-sep      { width: 1px; height: 40px; background: rgba(255,255,255,.15); }
+    .rating-google-badge {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 16px;
+      background: rgba(255,255,255,.07);
+      border-radius: 100px;
+      border: 1px solid rgba(255,255,255,.12);
+    }
+    .rating-google-g {
+      font-size: .95rem;
+      font-weight: 900;
+      font-family: var(--font-head);
+      background: linear-gradient(135deg, #4285F4 0%, #EA4335 40%, #FBBC05 70%, #34A853 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    .rating-source-text { font-size: .82rem; font-weight: 600; color: rgba(255,255,255,.8); }
+    .testimonials-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      margin-bottom: 56px;
+    }
+    .t-card {
+      position: relative;
+      background: rgba(255,255,255,.045);
+      border: 1px solid rgba(255,255,255,.08);
+      border-radius: var(--radius-lg);
+      padding: 32px;
+      overflow: hidden;
+      transition: transform .4s cubic-bezier(.22,1,.36,1),
+                  border-color .4s ease,
+                  box-shadow .4s ease;
+    }
+    .t-card::before {
+      content: '\201C';
+      position: absolute;
+      top: -10px; right: 20px;
+      font-size: 9rem;
+      font-family: Georgia, serif;
+      color: rgba(232,93,4,.14);
+      line-height: 1;
+      pointer-events: none;
+      transition: color .4s ease;
+    }
+    .t-card:hover {
+      transform: translateY(-8px);
+      border-color: rgba(232,93,4,.45);
+      box-shadow: 0 20px 60px rgba(232,93,4,.15);
+    }
+    .t-card:hover::before { color: rgba(232,93,4,.28); }
+    .t-stars   { display: flex; gap: 3px; margin-bottom: 16px; font-size: 1rem; color: #FBBF24; }
+    .t-text    { font-size: .93rem; color: rgba(255,255,255,.75); line-height: 1.75; margin-bottom: 24px; position: relative; z-index: 1; }
+    .t-footer  { display: flex; align-items: center; gap: 14px; padding-top: 20px; border-top: 1px solid rgba(255,255,255,.08); }
+    .t-avatar  { width: 44px; height: 44px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-family: var(--font-head); font-weight: 700; font-size: .95rem; color: #fff; flex-shrink: 0; }
+    .t-avatar-1 { background: linear-gradient(135deg, #E85D04, #FB923C); }
+    .t-avatar-2 { background: linear-gradient(135deg, #0EA5E9, #38BDF8); }
+    .t-avatar-3 { background: linear-gradient(135deg, #8B5CF6, #A78BFA); }
+    .t-avatar-4 { background: linear-gradient(135deg, #22C55E, #4ADE80); }
+    .t-avatar-5 { background: linear-gradient(135deg, #F43F5E, #FB7185); }
+    .t-avatar-6 { background: linear-gradient(135deg, #F59E0B, #FCD34D); }
+    .t-name    { font-family: var(--font-head); font-weight: 600; font-size: .92rem; color: #fff; }
+    .t-loc     { font-size: .78rem; color: rgba(255,255,255,.45); margin-top: 2px; }
+    .t-badge   { margin-left: auto; padding: 4px 12px; border-radius: 100px; font-size: .7rem; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; }
+    .t-badge-steildach { background: rgba(232,93,4,.2);   color: #FB923C; }
+    .t-badge-flachdach { background: rgba(14,165,233,.2);  color: #38BDF8; }
+    .t-badge-fassade   { background: rgba(34,197,94,.2);   color: #4ADE80; }
+    .t-badge-klempner  { background: rgba(168,85,247,.2);  color: #A78BFA; }
+    .t-badge-notdienst { background: rgba(244,63,94,.2);   color: #FB7185; }
+    .t-badge-belichtung{ background: rgba(245,158,11,.2);  color: #FCD34D; }
+    .testimonials-cta  { text-align: center; }
+    @media (max-width: 1024px) { .testimonials-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 640px)  {
+      .testimonials-grid { grid-template-columns: 1fr; }
+      .rating-bar { gap: 16px; padding: 16px 20px; }
+      .rating-score { font-size: 2.2rem; }
+    }
+
+    /* ==========================================
+       FORM TABS + ANFRAGE-KONFIGURATOR
+    ========================================== */
+    .form-tabs {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 28px;
+    }
+    .form-tab {
+      flex: 1;
+      padding: 12px 16px;
+      border-radius: var(--radius-sm);
+      border: 1.5px solid var(--clr-border);
+      background: var(--clr-light);
+      color: var(--clr-muted);
+      font-family: var(--font-body);
+      font-size: .9rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: var(--transition);
+      text-align: center;
+    }
+    .form-tab.active {
+      background: var(--clr-primary);
+      border-color: var(--clr-primary);
+      color: #fff;
+      box-shadow: 0 4px 16px rgba(232,93,4,.3);
+    }
+    .form-tab:not(.active):hover {
+      border-color: var(--clr-primary);
+      color: var(--clr-primary);
+    }
+    .tab-panel { display: none; }
+    .tab-panel.active { display: block; }
+    /* Progress bar */
+    .konfig-progress {
+      display: flex;
+      gap: 6px;
+      margin-bottom: 8px;
+    }
+    .konfig-progress-step {
+      flex: 1;
+      height: 4px;
+      background: var(--clr-border);
+      border-radius: 2px;
+      transition: background .35s ease;
+    }
+    .konfig-progress-step.done   { background: var(--clr-primary); }
+    .konfig-progress-step.active { background: var(--clr-primary-lt); }
+    .konfig-step-label {
+      font-size: .78rem;
+      font-weight: 600;
+      color: var(--clr-muted);
+      margin-bottom: 20px;
+    }
+    .konfig-step-label span { color: var(--clr-primary); }
+    .konfig-step { display: none; }
+    .konfig-step.active { display: block; }
+    /* Option tiles */
+    .konfig-options {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+    .konfig-option {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      padding: 16px 12px;
+      border: 2px solid var(--clr-border);
+      border-radius: var(--radius-md);
+      background: var(--clr-light);
+      cursor: pointer;
+      transition: var(--transition);
+      text-align: center;
+      font-size: .85rem;
+      font-weight: 500;
+      color: var(--clr-slate);
+    }
+    .konfig-option-icon { font-size: 1.8rem; line-height: 1; }
+    .konfig-option:hover { border-color: var(--clr-primary); background: rgba(232,93,4,.04); }
+    .konfig-option.selected {
+      border-color: var(--clr-primary);
+      background: rgba(232,93,4,.08);
+      color: var(--clr-primary);
+      box-shadow: 0 0 0 3px rgba(232,93,4,.15);
+    }
+    /* Slider */
+    .konfig-slider-wrap { margin: 12px 0 8px; }
+    .konfig-slider {
+      width: 100%;
+      accent-color: var(--clr-primary);
+      cursor: pointer;
+      height: 4px;
+    }
+    .konfig-slider-labels {
+      display: flex;
+      justify-content: space-between;
+      font-size: .78rem;
+      color: var(--clr-muted);
+      margin-top: 6px;
+    }
+    .konfig-slider-value {
+      display: inline-block;
+      background: var(--clr-primary);
+      color: #fff;
+      padding: 4px 14px;
+      border-radius: 100px;
+      font-size: .85rem;
+      font-weight: 700;
+      margin-top: 10px;
+    }
+    /* Radio group */
+    .konfig-radios {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+    .konfig-radio-label {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 12px 16px;
+      border: 1.5px solid var(--clr-border);
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      transition: var(--transition);
+      font-size: .9rem;
+      color: var(--clr-slate);
+    }
+    .konfig-radio-label:has(input:checked) {
+      border-color: var(--clr-primary);
+      background: rgba(232,93,4,.04);
+      color: var(--clr-primary-dk);
+    }
+    .konfig-radio-label input { accent-color: var(--clr-primary); }
+    /* Konfig form inputs */
+    .konfig-form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      margin-bottom: 14px;
+    }
+    .konfig-form-group label {
+      font-size: .85rem;
+      font-weight: 600;
+      color: var(--clr-slate);
+    }
+    .konfig-form-group input {
+      padding: 12px 16px;
+      border: 1.5px solid var(--clr-border);
+      border-radius: var(--radius-sm);
+      font-family: var(--font-body);
+      font-size: .95rem;
+      color: var(--clr-slate);
+      background: var(--clr-light);
+      outline: none;
+      transition: border-color .2s;
+      width: 100%;
+    }
+    .konfig-form-group input:focus {
+      border-color: var(--clr-primary);
+      background: #fff;
+      box-shadow: 0 0 0 4px rgba(232,93,4,.1);
+    }
+    .konfig-form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    /* Summary */
+    .konfig-summary {
+      background: var(--clr-light);
+      border-radius: var(--radius-md);
+      padding: 20px 24px;
+      border: 1px solid var(--clr-border);
+      margin-bottom: 8px;
+    }
+    .konfig-summary-title {
+      font-family: var(--font-head);
+      font-weight: 700;
+      font-size: .95rem;
+      color: var(--clr-dark);
+      margin-bottom: 14px;
+    }
+    .konfig-summary-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 8px 0;
+      border-bottom: 1px solid var(--clr-border);
+      font-size: .88rem;
+    }
+    .konfig-summary-row:last-child { border-bottom: none; }
+    .konfig-summary-key { color: var(--clr-muted); }
+    .konfig-summary-val { font-weight: 600; color: var(--clr-dark); }
+    /* Konfig navigation */
+    .konfig-nav { display: flex; gap: 12px; margin-top: 20px; }
+    .konfig-btn-back {
+      flex: 1;
+      padding: 14px;
+      border: 1.5px solid var(--clr-border);
+      border-radius: var(--radius-sm);
+      background: transparent;
+      color: var(--clr-slate);
+      font-family: var(--font-body);
+      font-weight: 600;
+      font-size: .95rem;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+    .konfig-btn-back:hover { border-color: var(--clr-slate); background: var(--clr-light); }
+    .konfig-btn-next {
+      flex: 2;
+      padding: 14px;
+      border: none;
+      border-radius: var(--radius-sm);
+      background: linear-gradient(135deg, var(--clr-primary), var(--clr-primary-dk));
+      color: #fff;
+      font-family: var(--font-head);
+      font-weight: 700;
+      font-size: .95rem;
+      cursor: pointer;
+      transition: var(--transition);
+      box-shadow: 0 4px 16px rgba(232,93,4,.3);
+    }
+    .konfig-btn-next:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px rgba(232,93,4,.45);
+    }
+    .konfig-btn-next:disabled { opacity: .6; cursor: not-allowed; transform: none; }
+    .konfig-success {
+      text-align: center;
+      padding: 40px 16px;
+      display: none;
+    }
+    .konfig-success-icon { font-size: 3rem; margin-bottom: 12px; }
+    .konfig-success h3 {
+      font-family: var(--font-head);
+      font-weight: 700;
+      font-size: 1.3rem;
+      color: var(--clr-dark);
+      margin-bottom: 8px;
+    }
+    .konfig-success p { font-size: .9rem; color: var(--clr-muted); line-height: 1.7; }
+    @media (max-width: 640px) {
+      .konfig-options { grid-template-columns: repeat(2, 1fr); }
+      .konfig-form-grid { grid-template-columns: 1fr; }
+    }
+
+    /* ==========================================
+       CHATBOT WIDGET
+    ========================================== */
+    #chatbot-bubble {
+      position: fixed;
+      bottom: 28px; right: 28px;
+      z-index: 1200;
+      width: 60px; height: 60px;
+      background: linear-gradient(135deg, var(--clr-primary), var(--clr-primary-dk));
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      box-shadow: 0 6px 28px rgba(232,93,4,.55);
+      transition: var(--transition);
+      border: none;
+      outline: none;
+    }
+    #chatbot-bubble:hover {
+      transform: scale(1.1);
+      box-shadow: 0 10px 40px rgba(232,93,4,.65);
+    }
+    #chatbot-bubble .cb-icon-chat,
+    #chatbot-bubble .cb-icon-close {
+      position: absolute;
+      font-size: 1.6rem;
+      line-height: 1;
+      transition: opacity .25s ease, transform .25s ease;
+    }
+    #chatbot-bubble .cb-icon-close {
+      opacity: 0;
+      transform: rotate(-90deg) scale(.6);
+      font-style: normal;
+      font-size: 1.3rem;
+      color: #fff;
+    }
+    #chatbot-bubble.open .cb-icon-chat  { opacity: 0; transform: rotate(90deg) scale(.6); }
+    #chatbot-bubble.open .cb-icon-close { opacity: 1; transform: rotate(0deg) scale(1); }
+
+    /* Ping dot */
+    #chatbot-bubble::after {
+      content: '';
+      position: absolute;
+      top: 4px; right: 4px;
+      width: 12px; height: 12px;
+      background: var(--clr-success);
+      border-radius: 50%;
+      border: 2px solid #fff;
+      animation: cbPing 2.5s ease infinite;
+    }
+    #chatbot-bubble.open::after { display: none; }
+    @keyframes cbPing {
+      0%,100% { transform: scale(1); opacity: 1; }
+      50%      { transform: scale(1.5); opacity: .5; }
+    }
+
+    /* Window */
+    #chatbot-window {
+      position: fixed;
+      bottom: 102px; right: 28px;
+      z-index: 1200;
+      width: 360px;
+      max-height: 520px;
+      display: flex;
+      flex-direction: column;
+      background: #fff;
+      border-radius: var(--radius-xl);
+      box-shadow: 0 24px 80px rgba(0,0,0,.2);
+      overflow: hidden;
+      opacity: 0;
+      transform: translateY(24px) scale(.94);
+      pointer-events: none;
+      transition: opacity .3s cubic-bezier(.4,0,.2,1),
+                  transform .3s cubic-bezier(.4,0,.2,1);
+      border: 1px solid var(--clr-border);
+    }
+    #chatbot-window.open {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+      pointer-events: all;
+    }
+    @media (max-width: 480px) {
+      #chatbot-window {
+        width: calc(100vw - 24px);
+        right: 12px;
+        bottom: 96px;
+        max-height: 70vh;
+      }
+      #chatbot-bubble { bottom: 18px; right: 16px; }
+    }
+
+    /* Header */
+    .cb-header {
+      background: linear-gradient(135deg, var(--clr-dark), var(--clr-slate));
+      padding: 16px 20px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-shrink: 0;
+    }
+    .cb-header-avatar {
+      width: 42px; height: 42px;
+      background: linear-gradient(135deg, var(--clr-primary), var(--clr-primary-lt));
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.3rem;
+      flex-shrink: 0;
+    }
+    .cb-header-info { flex: 1; }
+    .cb-header-name {
+      font-family: var(--font-head);
+      font-weight: 700;
+      font-size: .95rem;
+      color: #fff;
+      line-height: 1.2;
+    }
+    .cb-header-status {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      font-size: .72rem;
+      color: rgba(255,255,255,.65);
+      margin-top: 2px;
+    }
+    .cb-status-dot {
+      width: 7px; height: 7px;
+      background: var(--clr-success);
+      border-radius: 50%;
+    }
+
+    /* Messages */
+    #cb-messages {
+      flex: 1;
+      overflow-y: auto;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      scroll-behavior: smooth;
+    }
+    #cb-messages::-webkit-scrollbar { width: 4px; }
+    #cb-messages::-webkit-scrollbar-thumb { background: var(--clr-border); border-radius: 2px; }
+
+    .cb-msg {
+      display: flex;
+      gap: 8px;
+      align-items: flex-end;
+      animation: cbMsgIn .25s ease both;
+    }
+    @keyframes cbMsgIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+    .cb-msg.user { flex-direction: row-reverse; }
+    .cb-msg-avatar {
+      width: 28px; height: 28px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--clr-primary), var(--clr-primary-lt));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: .9rem;
+      flex-shrink: 0;
+    }
+    .cb-msg-bubble {
+      max-width: 78%;
+      padding: 10px 14px;
+      border-radius: 18px;
+      font-size: .875rem;
+      line-height: 1.55;
+      color: var(--clr-slate);
+      background: var(--clr-light);
+      border: 1px solid var(--clr-border);
+      border-bottom-left-radius: 4px;
+    }
+    .cb-msg.user .cb-msg-bubble {
+      background: linear-gradient(135deg, var(--clr-primary), var(--clr-primary-dk));
+      color: #fff;
+      border: none;
+      border-bottom-left-radius: 18px;
+      border-bottom-right-radius: 4px;
+    }
+
+    /* Typing indicator */
+    .cb-typing .cb-msg-bubble {
+      display: flex;
+      gap: 4px;
+      align-items: center;
+      padding: 12px 16px;
+    }
+    .cb-typing-dot {
+      width: 7px; height: 7px;
+      background: var(--clr-muted);
+      border-radius: 50%;
+      animation: cbTyping .9s ease infinite;
+    }
+    .cb-typing-dot:nth-child(2) { animation-delay: .15s; }
+    .cb-typing-dot:nth-child(3) { animation-delay: .30s; }
+    @keyframes cbTyping {
+      0%,60%,100% { transform: translateY(0); opacity: .5; }
+      30%          { transform: translateY(-5px); opacity: 1; }
+    }
+
+    /* Quick replies */
+    #cb-quick-replies {
+      padding: 0 16px 10px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+    }
+    .cb-qr {
+      padding: 6px 14px;
+      border: 1.5px solid var(--clr-primary);
+      border-radius: 100px;
+      background: rgba(232,93,4,.06);
+      color: var(--clr-primary);
+      font-family: var(--font-body);
+      font-size: .8rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: var(--transition);
+      white-space: nowrap;
+    }
+    .cb-qr:hover {
+      background: var(--clr-primary);
+      color: #fff;
+    }
+
+    /* Input area */
+    .cb-input-row {
+      padding: 12px 16px;
+      display: flex;
+      gap: 8px;
+      border-top: 1px solid var(--clr-border);
+      flex-shrink: 0;
+      background: #fff;
+    }
+    #cb-input {
+      flex: 1;
+      padding: 10px 14px;
+      border: 1.5px solid var(--clr-border);
+      border-radius: 100px;
+      font-family: var(--font-body);
+      font-size: .88rem;
+      color: var(--clr-slate);
+      outline: none;
+      background: var(--clr-light);
+      transition: border-color .2s;
+    }
+    #cb-input:focus { border-color: var(--clr-primary); background: #fff; }
+    #cb-send {
+      width: 40px; height: 40px;
+      border-radius: 50%;
+      border: none;
+      background: var(--clr-primary);
+      color: #fff;
+      font-size: 1rem;
+      cursor: pointer;
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: var(--transition);
+      box-shadow: 0 3px 12px rgba(232,93,4,.35);
+    }
+    #cb-send:hover { background: var(--clr-primary-dk); transform: scale(1.08); }
+  </style>
+
+  <!-- ===================== STRUCTURED DATA (JSON-LD) ===================== -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+
+      {
+        "@type": ["RoofingContractor", "LocalBusiness"],
+        "@id": "https://www.dachdeckermeister-schubert.de/#business",
+        "name": "Schubert GbR – Dachdeckermeisterbetrieb",
+        "alternateName": "Dachdeckermeister Schubert Wuppertal",
+        "description": "Dachdeckermeisterbetrieb in Wuppertal mit über 20 Jahren Erfahrung. Spezialisiert auf Steildacharbeiten, Flachdacharbeiten, Fassadenbau, Klempnerarbeiten, Belichtungs-Systeme, Trockenbau, Gerüstbau und Notdienst bei Sturmschäden. Staatlich geprüfter Meisterbetrieb unter der Leitung von Tim Schubert.",
+        "url": "https://www.dachdeckermeister-schubert.de",
+        "telephone": "+49-202-628133",
+        "email": "Firma-Schubert@hotmail.de",
+        "foundingDate": "2004",
+        "priceRange": "€€",
+        "currenciesAccepted": "EUR",
+        "paymentAccepted": "Banküberweisung, Bar",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Winterbergstraße 3",
+          "addressLocality": "Wuppertal",
+          "postalCode": "42289",
+          "addressCountry": "DE"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": "51.2653",
+          "longitude": "7.2203"
+        },
+        "areaServed": [
+          { "@type": "City", "name": "Wuppertal" },
+          { "@type": "City", "name": "Solingen" },
+          { "@type": "City", "name": "Remscheid" },
+          { "@type": "City", "name": "Velbert" },
+          { "@type": "AdministrativeArea", "name": "Bergisches Land" }
+        ],
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
+            "opens": "07:00",
+            "closes": "17:00"
+          }
+        ],
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "5.0",
+          "reviewCount": "40",
+          "bestRating": "5",
+          "worstRating": "1"
+        },
+        "review": [
+          {
+            "@type": "Review",
+            "author": { "@type": "Person", "name": "Klaus M." },
+            "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" },
+            "reviewBody": "Herr Schubert und sein Team haben unser Schieferdach komplett erneuert. Die Qualität der Arbeit ist herausragend – sauber, pünktlich und zu einem fairen Preis. Absolute Empfehlung!"
+          },
+          {
+            "@type": "Review",
+            "author": { "@type": "Person", "name": "Sandra K." },
+            "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" },
+            "reviewBody": "Unser Flachdach hat nach 30 Jahren getropft. Schubert GbR hat alles innerhalb weniger Tage professionell abgedichtet. Kein Stress, keine Überraschungen – einfach top!"
+          },
+          {
+            "@type": "Review",
+            "author": { "@type": "Person", "name": "Andreas F." },
+            "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" },
+            "reviewBody": "Nach dem Sturm war der Schaden groß. Schubert GbR war innerhalb weniger Stunden vor Ort und hat alles notgesichert. Danke für den schnellen und kompetenten Einsatz!"
+          }
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Dachdeckerleistungen Schubert GbR",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Steildacharbeiten",
+                "description": "Neueindeckung, Sanierung und Reparatur geneigter Dächer mit Ziegel, Schiefer und Bitumen. Meisterhafte Ausführung mit Gewährleistung."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Flachdacharbeiten",
+                "description": "Professionelle Abdichtung und Dämmung von Flachdächern, Garagen und Terrassen – dauerhaft dicht und energieeffizient."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Fassadenbau",
+                "description": "Gestaltung und Sanierung von Fassaden mit Klinker, Putz, Vinylit-Paneelen und anderen modernen Verkleidungssystemen."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Klempnerarbeiten",
+                "description": "Dachrinnen, Fallrohre, Blecharbeiten und Verwahrungen in Kupfer, Zink oder Aluminium – fachgerecht und langlebig."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Belichtungs-Systeme",
+                "description": "Einbau von Dachflächenfenstern, Lichtkuppeln und Gauben für mehr natürliches Licht und Wohnkomfort."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Trockenbau",
+                "description": "Innenwände, Decken, Dachausbau und Dämmung in Trockenbauweise – schnell, sauber und präzise ausgeführt."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Gerüstbau",
+                "description": "Auf- und Abbau von Arbeitsgerüsten für alle Gebäudetypen – sicher, normgerecht und nach Bedarf."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Notdienst Sturmschäden",
+                "description": "Schnelle Notfallhilfe bei Sturmschäden – Schubert GbR ist für Sie da, wenn es dringend ist."
+              }
+            }
+          ]
+        },
+        "employee": {
+          "@type": "Person",
+          "name": "Tim Schubert",
+          "jobTitle": "Dachdeckermeister",
+          "worksFor": { "@id": "https://www.dachdeckermeister-schubert.de/#business" }
+        }
+      },
+
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Welche Dachdeckerleistungen bietet Schubert GbR in Wuppertal an?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Schubert GbR bietet als Dachdeckermeisterbetrieb in Wuppertal folgende Leistungen: Steildacharbeiten (Neueindeckung, Sanierung, Reparatur), Flachdacharbeiten (Abdichtung, Dämmung), Fassadenbau (Klinker, Putz, Vinylit), Klempnerarbeiten (Dachrinnen, Fallrohre, Blecharbeiten), Belichtungs-Systeme (Dachflächenfenster, Lichtkuppeln), Trockenbau sowie Gerüstbau und Notdienst bei Sturmschäden."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Bietet Schubert GbR eine kostenlose Vor-Ort-Besichtigung an?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ja, Schubert GbR bietet eine kostenlose Vor-Ort-Besichtigung und ein unverbindliches Angebot an. Kontaktieren Sie uns unter 0202 / 628133 oder per E-Mail an Firma-Schubert@hotmail.de – wir kommen zu Ihnen nach Hause und begutachten Ihr Dach oder Ihre Fassade."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Wie schnell kommt Schubert GbR bei Sturmschäden und Notfällen?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Bei Sturmschäden und anderen Dachnotfällen kommt Schubert GbR schnellstmöglich zu Ihnen. Rufen Sie den Notdienst unter 0202 / 628133 an – wir sichern Ihr Dach und verhindern Folgeschäden."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "In welchen Städten und Regionen ist Schubert GbR tätig?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Schubert GbR ist in Wuppertal und der gesamten Umgebung tätig: Solingen, Remscheid, Velbert sowie im gesamten Bergischen Land. Der Betrieb ist in Wuppertal ansässig (Winterbergstraße 3)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Ist Schubert GbR ein zertifizierter Meisterbetrieb?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ja, Schubert GbR ist ein staatlich geprüfter und zertifizierter Dachdeckermeisterbetrieb. Dachdeckermeister Tim Schubert führt den Betrieb seit über 20 Jahren mit höchsten Qualitätsstandards – ZVDH-konforme Abdichtungssysteme und meisterhafte Ausführung mit Gewährleistung."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Was kostet eine Dachsanierung oder Dachreparatur in Wuppertal?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Die Kosten für eine Dachsanierung oder Dachreparatur hängen von Größe, Material und Art der Schäden ab. Schubert GbR erstellt Ihnen nach einer kostenlosen Vor-Ort-Besichtigung ein transparentes und unverbindliches Angebot. Rufen Sie uns an: 0202 / 628133."
+            }
+          }
+        ]
+      },
+
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Startseite – Dachdeckermeister Schubert Wuppertal",
+            "item": "https://www.dachdeckermeister-schubert.de/"
+          }
+        ]
+      }
+
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <!-- ===================== NAVIGATION ===================== -->
+  <nav class="nav" id="mainNav">
+    <div class="nav-logo">
+      <div class="nav-logo-icon">🏠</div>
+      <div>
+        <div>Schubert GbR</div>
+        <div style="font-size:.68rem;font-weight:400;color:var(--clr-muted);line-height:1">Dachdeckermeisterbetrieb</div>
+      </div>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#zukunft">Zukunftsweisend</a></li>
+      <li><a href="#ueber-uns">Über uns</a></li>
+      <li><a href="#firma">Die Firma</a></li>
+      <li><a href="#leistungen">Leistungen</a></li>
+      <li><a href="#testimonials">Kundenstimmen</a></li>
+      <li><a href="#technik">Technik</a></li>
+      <li><a href="#partner">Partner</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#kontakt" class="nav-cta">Kontakt</a></li>
+    </ul>
+    <button class="nav-hamburger" id="hamburger" aria-label="Menü öffnen">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <button class="mobile-close" id="mobileClose">✕</button>
+    <a href="#zukunft" class="mm-link">Zukunftsweisend</a>
+    <a href="#ueber-uns" class="mm-link">Über uns</a>
+    <a href="#firma" class="mm-link">Die Firma</a>
+    <a href="#leistungen" class="mm-link">Leistungen</a>
+    <a href="#testimonials" class="mm-link">Kundenstimmen</a>
+    <a href="#technik" class="mm-link">Technik</a>
+    <a href="#partner" class="mm-link">Partner</a>
+    <a href="#faq" class="mm-link">FAQ</a>
+    <a href="#kontakt" class="mm-link">Kontakt</a>
+  </div>
+
+  <!-- ===================== HERO ===================== -->
+  <section id="hero">
+    <canvas id="hero-canvas"></canvas>
+    <div class="hero-parallax-bg" id="parallaxBg"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content container">
+      <div class="hero-badge">
+        <span class="hero-badge-dot"></span>
+        Meisterbetrieb seit über 20 Jahren · Wuppertal
+      </div>
+      <h1 class="hero-headline">
+        Ihr <span>Fachmann</span><br/>für jedes Dach
+      </h1>
+      <p class="hero-sub">
+        Schubert GbR – Ihr Dachdeckermeisterbetrieb in Wuppertal. Wir bieten
+        kostengünstige und innovative Lösungen rund um Dach, Fassade und Abdichtung –
+        von der Planung bis zur fehlerfreien Ausführung.
+      </p>
+      <div class="hero-actions">
+        <a href="#kontakt" class="btn-primary">
+          <span>Kostenlose Beratung</span>
+          <span>→</span>
+        </a>
+        <a href="#leistungen" class="btn-outline">
+          <span>Unsere Leistungen</span>
+          <span>↓</span>
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-card">
+          <div class="num">20+</div>
+          <div class="lbl">Jahre Erfahrung</div>
+        </div>
+        <div class="stat-card">
+          <div class="num">500+</div>
+          <div class="lbl">Projekte</div>
+        </div>
+        <div class="stat-card">
+          <div class="num">100%</div>
+          <div class="lbl">Meisterqualität</div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Entdecken</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- ===================== ZUKUNFTSWEISEND ===================== -->
+  <section id="zukunft">
+    <div class="container section-pad">
+      <div class="zukunft-inner">
+        <div class="zukunft-text reveal-left">
+          <div class="section-label">Zukunftsweisend</div>
+          <h2 class="section-title">Modernes Handwerk<br/>für die Zukunft</h2>
+          <p class="section-sub">
+            Wir setzen auf modernste Technologien und nachhaltige Materialien.
+            Service wird bei uns großgeschrieben – zuverlässige Fachkompetenz
+            und transparente Abrechnung zeichnen uns aus.
+          </p>
+          <div class="zukunft-features">
+            <div class="zukunft-feat">
+              <div class="zukunft-feat-icon">♻️</div>
+              <div>
+                <div class="zukunft-feat-title">Nachhaltigkeit</div>
+                <div class="zukunft-feat-desc">Ressourcenschonende Materialien und umweltbewusste Arbeitsweise</div>
+              </div>
+            </div>
+            <div class="zukunft-feat">
+              <div class="zukunft-feat-icon">🔬</div>
+              <div>
+                <div class="zukunft-feat-title">Modernste Technik</div>
+                <div class="zukunft-feat-desc">State-of-the-art Werkzeug und Verarbeitungsmethoden</div>
+              </div>
+            </div>
+            <div class="zukunft-feat">
+              <div class="zukunft-feat-icon">🛡️</div>
+              <div>
+                <div class="zukunft-feat-title">Garantie & Qualität</div>
+                <div class="zukunft-feat-desc">Meisterhafte Ausführung mit Gewährleistung auf alle Arbeiten</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="zukunft-visual reveal-right reveal-delay-2">
+          <div class="zukunft-card-3d">
+            <div class="zukunft-card-title">🏆 Unsere Qualitätsmerkmale</div>
+            <div class="zukunft-card-items-wrap">
+              <div class="zci-row">
+                <div class="zci-label"><span class="zci-name">Kundenzufriedenheit</span><span class="zci-pct">98%</span></div>
+                <div class="zcitem-bar"><div class="zcitem-bar-fill" style="width:98%;background:linear-gradient(90deg,#22C55E,#86efac)"></div></div>
+              </div>
+              <div class="zci-row">
+                <div class="zci-label"><span class="zci-name">Termingenauigkeit</span><span class="zci-pct">95%</span></div>
+                <div class="zcitem-bar"><div class="zcitem-bar-fill" style="width:95%;background:linear-gradient(90deg,var(--clr-sky),#7dd3fc)"></div></div>
+              </div>
+              <div class="zci-row">
+                <div class="zci-label"><span class="zci-name">Weiterempfehlung</span><span class="zci-pct">97%</span></div>
+                <div class="zcitem-bar"><div class="zcitem-bar-fill" style="width:97%;background:linear-gradient(90deg,var(--clr-primary),var(--clr-primary-lt))"></div></div>
+              </div>
+              <div class="zci-row">
+                <div class="zci-label"><span class="zci-name">Meisterqualität</span><span class="zci-pct">100%</span></div>
+                <div class="zcitem-bar"><div class="zcitem-bar-fill" style="width:100%;background:linear-gradient(90deg,#a855f7,#c084fc)"></div></div>
+              </div>
+            </div>
+            <div style="margin-top:28px;padding-top:20px;border-top:1px solid rgba(255,255,255,.1);display:flex;gap:20px;">
+              <div style="text-align:center">
+                <div style="font-size:1.5rem;font-weight:800;color:var(--clr-primary-lt)">A+</div>
+                <div style="font-size:.72rem;opacity:.6;margin-top:2px">Meisterbetrieb</div>
+              </div>
+              <div style="text-align:center">
+                <div style="font-size:1.5rem;font-weight:800;color:#22C55E">✓</div>
+                <div style="font-size:.72rem;opacity:.6;margin-top:2px">Zertifiziert</div>
+              </div>
+              <div style="text-align:center">
+                <div style="font-size:1.5rem;font-weight:800;color:var(--clr-sky)">24h</div>
+                <div style="font-size:.72rem;opacity:.6;margin-top:2px">Notdienst</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== ÜBER UNS ===================== -->
+  <section id="ueber-uns">
+    <div class="container section-pad">
+      <div class="ueber-grid">
+        <div class="ueber-img-wrap reveal-left">
+          <div class="ueber-img-main">
+            <img
+              src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=800&auto=format&fit=crop&q=80"
+              alt="Dachdeckermeister Tim Schubert bei der Arbeit – Dachdeckermeisterbetrieb Schubert GbR Wuppertal"
+              loading="lazy"
+              width="800"
+              height="600"
+            />
+          </div>
+          <div class="ueber-img-badge">
+            <div class="big">Tim</div>
+            <div class="sml">Schubert<br/>Dachdeckermeister</div>
+          </div>
+          <div class="ueber-img-accent"></div>
+        </div>
+        <div class="ueber-text reveal-right reveal-delay-2">
+          <div class="section-label">Über uns</div>
+          <h2 class="section-title">Tradition trifft<br/><span>Innovation</span></h2>
+          <p class="section-sub">
+            Als Dachdeckermeisterbetrieb in Wuppertal steht Schubert GbR seit über
+            20 Jahren für höchste Handwerksqualität. Unter der Leitung von
+            Dachdeckermeister Tim Schubert vereinen wir bewährtes Fachwissen mit
+            modernsten Techniken und Materialien.
+          </p>
+          <p class="section-sub" style="margin-top:16px">
+            Unser Anspruch: Jedes Projekt mit der gleichen Sorgfalt und Leidenschaft
+            umzusetzen – egal ob kleine Reparatur oder komplette Dachsanierung.
+            Zuverlässigkeit, Transparenz und Kundenorientierung sind unsere
+            Grundwerte.
+          </p>
+          <div class="ueber-values" style="margin-top:32px">
+            <div class="ueber-val">
+              <div class="ueber-val-icon">🎓</div>
+              <div class="ueber-val-title">Meisterbetrieb</div>
+              <div class="ueber-val-desc">Staatlich geprüft & zertifizierter Fachbetrieb</div>
+            </div>
+            <div class="ueber-val">
+              <div class="ueber-val-icon">📍</div>
+              <div class="ueber-val-title">Regional</div>
+              <div class="ueber-val-desc">Verwurzelt in Wuppertal & Umgebung</div>
+            </div>
+            <div class="ueber-val">
+              <div class="ueber-val-icon">💬</div>
+              <div class="ueber-val-title">Beratung</div>
+              <div class="ueber-val-desc">Kostenlose Vor-Ort-Besichtigung</div>
+            </div>
+            <div class="ueber-val">
+              <div class="ueber-val-icon">⚡</div>
+              <div class="ueber-val-title">Reaktionsschnell</div>
+              <div class="ueber-val-desc">Schnelle Hilfe auch bei Notfällen</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== DIE FIRMA – CAROUSEL ===================== -->
+  <section id="firma">
+    <div class="container section-pad">
+      <div class="firma-header reveal">
+        <div class="section-label">Die Firma</div>
+        <h2 class="section-title">Einblick in unsere Arbeit</h2>
+        <p class="section-sub">
+          Bilder sagen mehr als tausend Worte – sehen Sie selbst, welche Qualität
+          und Sorgfalt in jedem unserer Projekte steckt.
+        </p>
+      </div>
+      <div class="carousel-wrap reveal reveal-delay-1">
+        <div class="carousel-track" id="carouselTrack">
+          <!-- Slide 1 -->
+          <div class="carousel-slide">
+            <img class="carousel-slide-img"
+              src="https://images.unsplash.com/photo-1632778149955-e80f8ceca2e8?w=1200&auto=format&fit=crop&q=80"
+              alt="Schieferdeckung – Neueindeckung Steildach durch Schubert GbR Wuppertal"
+              loading="lazy"
+              width="1200"
+              height="525" />
+            <div class="carousel-slide-overlay"></div>
+            <div class="carousel-caption">
+              <h3>Schiefervordach</h3>
+              <p>Hochwertige Neueindeckung mit Naturschiefer</p>
+            </div>
+          </div>
+          <!-- Slide 2 -->
+          <div class="carousel-slide">
+            <img class="carousel-slide-img"
+              src="https://images.unsplash.com/photo-1626802631769-4f6f30a88dc6?w=1200&auto=format&fit=crop&q=80"
+              alt="Flachdachabdichtung mit Flüssigkunststoff – Fachbetrieb Schubert GbR Wuppertal"
+              loading="lazy"
+              width="1200"
+              height="525" />
+            <div class="carousel-slide-overlay"></div>
+            <div class="carousel-caption">
+              <h3>Abdichtung mit Flüssigkunststoff</h3>
+              <p>Dauerhafter Schutz für Flachdächer und Terrassen</p>
+            </div>
+          </div>
+          <!-- Slide 3 -->
+          <div class="carousel-slide">
+            <img class="carousel-slide-img"
+              src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=1200&auto=format&fit=crop&q=80"
+              alt="Dachgaube mit Naturschiefer – Dacharbeiten von Schubert GbR Wuppertal"
+              loading="lazy"
+              width="1200"
+              height="525" />
+            <div class="carousel-slide-overlay"></div>
+            <div class="carousel-caption">
+              <h3>Dachgaube – Naturschiefer</h3>
+              <p>Dachgaube neu mit hochwertigem Naturschiefer eingedeckt</p>
+            </div>
+          </div>
+          <!-- Slide 4 -->
+          <div class="carousel-slide">
+            <img class="carousel-slide-img"
+              src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=1200&auto=format&fit=crop&q=80"
+              alt="Vinylit-Paneelfassade – Fassadenbau durch Schubert GbR Wuppertal"
+              loading="lazy"
+              width="1200"
+              height="525" />
+            <div class="carousel-slide-overlay"></div>
+            <div class="carousel-caption">
+              <h3>Paneelfassade mit Vinylit</h3>
+              <p>Moderne Fassadenverkleidung für nachhaltigen Wetterschutz</p>
+            </div>
+          </div>
+          <!-- Slide 5 -->
+          <div class="carousel-slide">
+            <img class="carousel-slide-img"
+              src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1200&auto=format&fit=crop&q=80"
+              alt="Komplette Dachsanierung Wuppertal – Schubert GbR Dachdeckermeisterbetrieb"
+              loading="lazy"
+              width="1200"
+              height="525" />
+            <div class="carousel-slide-overlay"></div>
+            <div class="carousel-caption">
+              <h3>Komplette Dachsanierung</h3>
+              <p>Von der Planung bis zur schlüsselfertigen Übergabe</p>
+            </div>
+          </div>
+        </div>
+        <button class="carousel-prev" id="carouselPrev" aria-label="Vorheriges Bild">‹</button>
+        <button class="carousel-next" id="carouselNext" aria-label="Nächstes Bild">›</button>
+        <div class="carousel-dots" id="carouselDots"></div>
+      </div>
+      <div class="firma-info-strip">
+        <div class="info-box reveal-scale reveal-delay-1">
+          <div class="info-box-icon">📍</div>
+          <div class="info-box-title">Wuppertal</div>
+          <div class="info-box-desc">Winterbergstr. 3<br/>& Norrenbergstr. 6a</div>
+        </div>
+        <div class="info-box reveal-scale reveal-delay-2">
+          <div class="info-box-icon">📞</div>
+          <div class="info-box-title">Telefon</div>
+          <div class="info-box-desc">0202 / 628133<br/>Jetzt anrufen</div>
+        </div>
+        <div class="info-box reveal-scale reveal-delay-3">
+          <div class="info-box-icon">✉️</div>
+          <div class="info-box-title">E-Mail</div>
+          <div class="info-box-desc">Firma-Schubert@hotmail.de</div>
+        </div>
+        <div class="info-box reveal-scale reveal-delay-4">
+          <div class="info-box-icon">🚨</div>
+          <div class="info-box-title">Notdienst</div>
+          <div class="info-box-desc">Schnelle Hilfe<br/>bei Sturmschäden</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== LEISTUNGEN ===================== -->
+  <section id="leistungen">
+    <div class="container section-pad">
+      <div class="leistungen-header reveal">
+        <div class="section-label">Unsere Leistungen</div>
+        <h2 class="section-title">Was wir für Sie tun</h2>
+        <p class="section-sub">
+          Als Meisterbetrieb bieten wir das gesamte Spektrum des Dachdeckerhandwerks –
+          professionell, zuverlässig und zum fairen Preis.
+        </p>
+      </div>
+      <div class="leistungen-grid">
+        <div class="leistung-card reveal-scale reveal-delay-1">
+          <div class="leistung-card-icon">🏠</div>
+          <div class="leistung-card-title">Steildacharbeiten</div>
+          <div class="leistung-card-desc">Neueindeckung, Sanierung und Reparatur geneigter Dächer mit allen gängigen Materialien wie Ziegel, Schiefer und Bitumen.</div>
+          <div class="leistung-card-arrow">→</div>
+        </div>
+        <div class="leistung-card reveal-scale reveal-delay-2">
+          <div class="leistung-card-icon">🏢</div>
+          <div class="leistung-card-title">Flachdacharbeiten</div>
+          <div class="leistung-card-desc">Professionelle Abdichtung und Dämmung von Flachdächern, Garagen und Terrassen – dauerhaft dicht und energieeffizient.</div>
+          <div class="leistung-card-arrow">→</div>
+        </div>
+        <div class="leistung-card reveal-scale reveal-delay-3">
+          <div class="leistung-card-icon">🧱</div>
+          <div class="leistung-card-title">Fassadenbau</div>
+          <div class="leistung-card-desc">Gestaltung und Sanierung von Fassaden mit Klinker, Putz, Vinylit-Paneelen und anderen modernen Verkleidungssystemen.</div>
+          <div class="leistung-card-arrow">→</div>
+        </div>
+        <div class="leistung-card reveal-scale reveal-delay-4">
+          <div class="leistung-card-icon">☀️</div>
+          <div class="leistung-card-title">Belichtungs-Systeme</div>
+          <div class="leistung-card-desc">Einbau von Dachflächenfenstern, Lichtkuppeln und Gauben für mehr natürliches Licht und Wohnkomfort.</div>
+          <div class="leistung-card-arrow">→</div>
+        </div>
+        <div class="leistung-card reveal-scale reveal-delay-1">
+          <div class="leistung-card-icon">🔧</div>
+          <div class="leistung-card-title">Klempnerarbeiten</div>
+          <div class="leistung-card-desc">Dachrinnen, Fallrohre, Blecharbeiten und Verwahrungen – fachgerecht hergestellt und montiert in Kupfer, Zink oder Aluminium.</div>
+          <div class="leistung-card-arrow">→</div>
+        </div>
+        <div class="leistung-card reveal-scale reveal-delay-2">
+          <div class="leistung-card-icon">🏗️</div>
+          <div class="leistung-card-title">Trockenbau</div>
+          <div class="leistung-card-desc">Innenwände, Decken, Dachausbauten und Dämmung in Trockenbauweise – schnell, sauber und präzise ausgeführt.</div>
+          <div class="leistung-card-arrow">→</div>
+        </div>
+        <div class="leistung-card reveal-scale reveal-delay-3">
+          <div class="leistung-card-icon">🪜</div>
+          <div class="leistung-card-title">Gerüstbau</div>
+          <div class="leistung-card-desc">Auf- und Abbau von Arbeitsgerüsten für alle Gebäudetypen – sicher, normgerecht und nach Bedarf.</div>
+          <div class="leistung-card-arrow">→</div>
+        </div>
+        <div class="leistung-card reveal-scale reveal-delay-4">
+          <div class="leistung-card-icon">⭐</div>
+          <div class="leistung-card-title">Sonstige Arbeiten</div>
+          <div class="leistung-card-desc">Notdienst bei Sturmschäden, Begutachtungen, Beratung & Planung – wir sind Ihr Ansprechpartner rund ums Gebäude.</div>
+          <div class="leistung-card-arrow">→</div>
+        </div>
+      </div>
+      <div class="leistungen-cta reveal">
+        <a href="#kontakt" class="btn-primary" style="display:inline-flex">
+          Jetzt Angebot anfragen →
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== KUNDENSTIMMEN ===================== -->
+  <section id="testimonials">
+    <div class="container section-pad">
+      <div class="testimonials-header reveal">
+        <div class="section-label">Kundenstimmen</div>
+        <h2 class="section-title">Was unsere <span>Kunden sagen</span></h2>
+        <p class="section-sub">
+          Zufriedene Kunden sind unser größter Antrieb. Lesen Sie, was echte
+          Auftraggeber über unsere Arbeit berichten.
+        </p>
+      </div>
+
+      <div class="rating-bar reveal reveal-delay-1">
+        <div class="rating-score">5,0</div>
+        <div class="rating-stars">
+          <div class="rating-stars-row">★★★★★</div>
+          <div class="rating-count">Basierend auf 40+ Bewertungen</div>
+        </div>
+        <div class="rating-sep"></div>
+        <div class="rating-google-badge">
+          <div class="rating-google-g">G</div>
+          <span class="rating-source-text">Google Rezensionen · Wuppertal</span>
+        </div>
+      </div>
+
+      <div class="testimonials-grid">
+
+        <!-- 1 -->
+        <div class="t-card reveal-scale reveal-delay-1">
+          <div class="t-stars">★★★★★</div>
+          <p class="t-text">
+            „Herr Schubert und sein Team haben unser Schieferdach komplett erneuert.
+            Die Qualität der Arbeit ist herausragend – sauber, pünktlich und zu einem
+            fairen Preis. Absolute Empfehlung!"
+          </p>
+          <div class="t-footer">
+            <div class="t-avatar t-avatar-1">KM</div>
+            <div>
+              <div class="t-name">Klaus M.</div>
+              <div class="t-loc">Wuppertal-Elberfeld</div>
+            </div>
+            <span class="t-badge t-badge-steildach">Steildach</span>
+          </div>
+        </div>
+
+        <!-- 2 -->
+        <div class="t-card reveal-scale reveal-delay-2">
+          <div class="t-stars">★★★★★</div>
+          <p class="t-text">
+            „Unser Flachdach hat nach 30 Jahren getropft. Schubert GbR hat alles
+            innerhalb weniger Tage professionell abgedichtet. Kein Stress, keine
+            Überraschungen – einfach top!"
+          </p>
+          <div class="t-footer">
+            <div class="t-avatar t-avatar-2">SK</div>
+            <div>
+              <div class="t-name">Sandra K.</div>
+              <div class="t-loc">Wuppertal-Barmen</div>
+            </div>
+            <span class="t-badge t-badge-flachdach">Flachdach</span>
+          </div>
+        </div>
+
+        <!-- 3 -->
+        <div class="t-card reveal-scale reveal-delay-3">
+          <div class="t-stars">★★★★★</div>
+          <p class="t-text">
+            „Die neue Vinylit-Fassade hat unser Haus komplett verwandelt. Das Team
+            arbeitete äußerst präzise und hinterließ die Baustelle stets ordentlich.
+            Wir sind rundum begeistert!"
+          </p>
+          <div class="t-footer">
+            <div class="t-avatar t-avatar-3">TW</div>
+            <div>
+              <div class="t-name">Thomas &amp; Petra W.</div>
+              <div class="t-loc">Solingen</div>
+            </div>
+            <span class="t-badge t-badge-fassade">Fassade</span>
+          </div>
+        </div>
+
+        <!-- 4 -->
+        <div class="t-card reveal-scale reveal-delay-1">
+          <div class="t-stars">★★★★★</div>
+          <p class="t-text">
+            „Nach dem Sturm war der Schaden groß. Schubert GbR war innerhalb weniger
+            Stunden vor Ort und hat alles notgesichert. Danke für den schnellen und
+            kompetenten Einsatz!"
+          </p>
+          <div class="t-footer">
+            <div class="t-avatar t-avatar-4">AF</div>
+            <div>
+              <div class="t-name">Andreas F.</div>
+              <div class="t-loc">Remscheid</div>
+            </div>
+            <span class="t-badge t-badge-notdienst">Notdienst</span>
+          </div>
+        </div>
+
+        <!-- 5 -->
+        <div class="t-card reveal-scale reveal-delay-2">
+          <div class="t-stars">★★★★★</div>
+          <p class="t-text">
+            „Die Kupferdachrinnen sehen fantastisch aus und funktionieren einwandfrei.
+            Herr Schubert hat uns sehr gut beraten und alle Arbeiten wurden termingerecht
+            und in bester Qualität ausgeführt."
+          </p>
+          <div class="t-footer">
+            <div class="t-avatar t-avatar-5">ML</div>
+            <div>
+              <div class="t-name">Markus L.</div>
+              <div class="t-loc">Wuppertal</div>
+            </div>
+            <span class="t-badge t-badge-klempner">Klempner</span>
+          </div>
+        </div>
+
+        <!-- 6 -->
+        <div class="t-card reveal-scale reveal-delay-3">
+          <div class="t-stars">★★★★★</div>
+          <p class="t-text">
+            „Der Einbau des Dachflächenfensters hat unseren Dachboden in ein echtes
+            Wohnzimmer verwandelt. Sehr sauber gearbeitet, perfekt abgedichtet –
+            das Ergebnis übertrifft alle Erwartungen!"
+          </p>
+          <div class="t-footer">
+            <div class="t-avatar t-avatar-6">FB</div>
+            <div>
+              <div class="t-name">Familie Brünner</div>
+              <div class="t-loc">Velbert</div>
+            </div>
+            <span class="t-badge t-badge-belichtung">Belichtung</span>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="testimonials-cta reveal">
+        <a href="#kontakt" class="btn-primary" style="display:inline-flex">
+          Jetzt kostenlose Beratung anfragen →
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== TECHNIK / AUSSTATTUNG ===================== -->
+  <section id="technik">
+    <div class="container section-pad">
+      <div class="technik-grid">
+        <div class="reveal-left">
+          <div class="section-label">Technik & Ausstattung</div>
+          <h2 class="section-title">Modernste <span>Werkzeuge</span><br/>für beste Ergebnisse</h2>
+          <p class="section-sub">
+            Unser Maschinenpark und unsere Ausrüstung entsprechen dem neuesten
+            Stand der Technik. So garantieren wir präzise Arbeitsergebnisse,
+            effiziente Abläufe und höchste Sicherheit auf jeder Baustelle.
+          </p>
+          <div class="technik-list">
+            <div class="technik-item">
+              <div class="technik-item-icon">🔍</div>
+              <div>
+                <div class="technik-item-title">Thermografie & Feuchtemessung</div>
+                <div class="technik-item-desc">Professionelle Diagnose von Wärmebrücken, Feuchteschäden und Leckagen ohne Öffnung</div>
+              </div>
+            </div>
+            <div class="technik-item">
+              <div class="technik-item-icon">🚁</div>
+              <div>
+                <div class="technik-item-title">Drohnenbefliegung</div>
+                <div class="technik-item-desc">Luftbildaufnahmen für präzise Schadensanalyse auch schwer zugänglicher Dachflächen</div>
+              </div>
+            </div>
+            <div class="technik-item">
+              <div class="technik-item-icon">💧</div>
+              <div>
+                <div class="technik-item-title">Flüssigkunststoff-Systeme</div>
+                <div class="technik-item-desc">Modernste Abdichtungssysteme für dauerhaften und nahtlosen Schutz aller Flächen</div>
+              </div>
+            </div>
+            <div class="technik-item">
+              <div class="technik-item-icon">📐</div>
+              <div>
+                <div class="technik-item-title">3D-Aufmaß & CAD-Planung</div>
+                <div class="technik-item-desc">Präzise digitale Planung für optimalen Materialeinsatz und fehlerfreie Ausführung</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="technik-visual reveal-right reveal-delay-2">
+          <div class="technik-3d-card">
+            <div class="t3d-header">
+              <div class="t3d-logo">🏠</div>
+              <div>
+                <div class="t3d-title">Schubert GbR</div>
+                <div class="t3d-sub">Technische Ausstattung</div>
+              </div>
+            </div>
+            <div class="t3d-items">
+              <div class="t3d-item">
+                <div class="t3d-check">✓</div>
+                Moderne Heißluftgeräte & Schweißtechnik
+              </div>
+              <div class="t3d-item">
+                <div class="t3d-check">✓</div>
+                Professionelle Gerüst- & Hubarbeitsbühnen
+              </div>
+              <div class="t3d-item">
+                <div class="t3d-check">✓</div>
+                Fachgerechte Schutzkleidung & Sicherheitssysteme
+              </div>
+              <div class="t3d-item">
+                <div class="t3d-check">✓</div>
+                Thermografie-Kamera für Diagnosen
+              </div>
+              <div class="t3d-item">
+                <div class="t3d-check">✓</div>
+                Digitale Aufmaß- & Planungssoftware
+              </div>
+              <div class="t3d-item">
+                <div class="t3d-check">✓</div>
+                Zertifizierte Abdichtungssysteme (ZVDH-konform)
+              </div>
+              <div class="t3d-item">
+                <div class="t3d-check">✓</div>
+                Fully-equipped Fahrzeugflotte
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PARTNER ===================== -->
+  <section id="partner">
+    <div class="container section-pad">
+      <div class="partner-header reveal">
+        <div class="section-label">Partner</div>
+        <h2 class="section-title">Unsere <span>Netzwerk-Partner</span></h2>
+        <p class="section-sub">
+          Wenn andere Gewerke gefragt sind, arbeiten wir mit diesen bewährten
+          Fachbetrieben aus Wuppertal zusammen – für ein rundum sorgloses Ergebnis.
+        </p>
+      </div>
+
+      <div class="partner-grid">
+
+        <!-- Partner 1: Viehweger -->
+        <div class="partner-card reveal-scale reveal-delay-1">
+          <div class="partner-icon partner-icon-1">🔧</div>
+          <div class="partner-trade">Rohr & Kanal</div>
+          <div class="partner-name">Stephan Viehweger</div>
+          <p class="partner-desc">
+            Professionelle Rohr- und Kanalreinigung in Wuppertal und Umgebung –
+            schnell, zuverlässig und sauber.
+          </p>
+          <div class="partner-divider"></div>
+          <div class="partner-contact">
+            <div class="partner-contact-item">
+              <span class="partner-contact-icon">📞</span>
+              <span>0202 / 265 38 18</span>
+            </div>
+          </div>
+          <a href="http://www.kanal-viehweger.com" target="_blank" rel="noopener" class="partner-link">
+            <span>Website besuchen</span>
+            <span>↗</span>
+          </a>
+        </div>
+
+        <!-- Partner 2: Kunzelmann -->
+        <div class="partner-card reveal-scale reveal-delay-2">
+          <div class="partner-icon partner-icon-2">🏭</div>
+          <div class="partner-trade">Schornsteinfeger & Energieberatung</div>
+          <div class="partner-name">Horst Kunzelmann</div>
+          <p class="partner-desc">
+            Bezirksschornsteinfegermeister und zertifizierter Gebäudeenergieberater HWK –
+            Ihr Experte für Heizung und Energieeffizienz.
+          </p>
+          <div class="partner-divider"></div>
+          <div class="partner-contact">
+            <div class="partner-contact-item">
+              <span class="partner-contact-icon">📞</span>
+              <span>0202 / 2985393</span>
+            </div>
+          </div>
+          <a href="http://www.bsm-kunzelmann.de" target="_blank" rel="noopener" class="partner-link">
+            <span>Website besuchen</span>
+            <span>↗</span>
+          </a>
+        </div>
+
+        <!-- Partner 3: alecke -->
+        <div class="partner-card reveal-scale reveal-delay-3">
+          <div class="partner-icon partner-icon-3">🌡️</div>
+          <div class="partner-trade">Heizung & Sanitär</div>
+          <div class="partner-name">alecke GmbH</div>
+          <p class="partner-desc">
+            Heizung und Sanitär aus einer Hand – kompetente Beratung, Installation
+            und Wartung für Privat- und Gewerbekunden.
+          </p>
+          <div class="partner-divider"></div>
+          <div class="partner-contact">
+            <div class="partner-contact-item">
+              <span class="partner-contact-icon">📞</span>
+              <span>0202 / 2701885</span>
+            </div>
+          </div>
+          <a href="https://alecke.com" target="_blank" rel="noopener" class="partner-link">
+            <span>Website besuchen</span>
+            <span>↗</span>
+          </a>
+        </div>
+
+        <!-- Partner 4: Besser Schmitz -->
+        <div class="partner-card reveal-scale reveal-delay-4">
+          <div class="partner-icon partner-icon-4">🖌️</div>
+          <div class="partner-trade">Malerfachbetrieb</div>
+          <div class="partner-name">Besser Schmitz</div>
+          <p class="partner-desc">
+            Qualitäts-Malerfachbetrieb in Wuppertal – von der Innenraumgestaltung
+            bis zur Fassadenbeschichtung, immer mit höchstem Anspruch.
+          </p>
+          <div class="partner-divider"></div>
+          <div class="partner-contact">
+            <div class="partner-contact-item">
+              <span class="partner-contact-icon">📞</span>
+              <span>0202 / 89832870</span>
+            </div>
+          </div>
+          <a href="https://www.besser-schmitz-malerfachbetrieb.de" target="_blank" rel="noopener" class="partner-link">
+            <span>Website besuchen</span>
+            <span>↗</span>
+          </a>
+        </div>
+
+      </div>
+
+      <div class="partner-note reveal">
+        <p class="partner-note-text">
+          <strong>Rundum-Service aus einer Hand:</strong> Dank unserem bewährten Netzwerk
+          können wir Ihnen für alle anfallenden Gewerke rund ums Haus kompetente
+          Ansprechpartner empfehlen – koordiniert, zuverlässig und aus der Region.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== KONTAKT ===================== -->
+  <section id="kontakt">
+    <div class="container section-pad">
+      <div class="kontakt-grid">
+        <div class="kontakt-info reveal-left">
+          <div class="section-label">Kontakt</div>
+          <h2 class="section-title">Sprechen wir<br/>über <span>Ihr Projekt</span></h2>
+          <p class="section-sub">
+            Wir sind für Sie da! Kontaktieren Sie uns für eine kostenlose
+            Vor-Ort-Besichtigung oder ein unverbindliches Angebot.
+            Wir helfen Ihnen gerne weiter.
+          </p>
+          <div class="kontakt-details">
+            <div class="k-detail">
+              <div class="k-detail-icon">📍</div>
+              <div>
+                <div class="k-detail-title">Adresse</div>
+                <div class="k-detail-val">Winterbergstr. 3, Wuppertal<br/>Lager: Norrenbergstr. 6a</div>
+              </div>
+            </div>
+            <div class="k-detail">
+              <div class="k-detail-icon">📞</div>
+              <div>
+                <div class="k-detail-title">Telefon</div>
+                <div class="k-detail-val"><a href="tel:+49202628133">0202 / 628133</a></div>
+              </div>
+            </div>
+            <div class="k-detail">
+              <div class="k-detail-icon">✉️</div>
+              <div>
+                <div class="k-detail-title">E-Mail</div>
+                <div class="k-detail-val"><a href="mailto:Firma-Schubert@hotmail.de">Firma-Schubert@hotmail.de</a></div>
+              </div>
+            </div>
+            <div class="k-detail">
+              <div class="k-detail-icon">🚨</div>
+              <div>
+                <div class="k-detail-title">Notdienst</div>
+                <div class="k-detail-val">Schnelle Hilfe bei Sturmschäden –<br/>rufen Sie uns jederzeit an!</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="kontakt-form-wrap reveal-right reveal-delay-2">
+          <!-- Tab switcher -->
+          <div class="form-tabs">
+            <button class="form-tab active" data-tab="message">📬 Nachricht senden</button>
+            <button class="form-tab" data-tab="konfigurator">🔧 Anfrage-Konfigurator</button>
+          </div>
+
+          <!-- Tab 1: Nachricht -->
+          <div class="tab-panel active" id="tab-message">
+          <div id="contactForm">
+            <div class="form-title">📬 Nachricht senden</div>
+            <form id="theForm" novalidate>
+              <div class="form-grid">
+                <div class="form-group">
+                  <label class="form-label" for="fname">Vorname <span>*</span></label>
+                  <input class="form-input" type="text" id="fname" name="fname" placeholder="Max" required />
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="lname">Nachname <span>*</span></label>
+                  <input class="form-input" type="text" id="lname" name="lname" placeholder="Mustermann" required />
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="email">E-Mail <span>*</span></label>
+                  <input class="form-input" type="email" id="email" name="email" placeholder="max@beispiel.de" required />
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="phone">Telefon</label>
+                  <input class="form-input" type="tel" id="phone" name="phone" placeholder="0202 / …" />
+                </div>
+                <div class="form-group full">
+                  <label class="form-label" for="subject">Betreff <span>*</span></label>
+                  <select class="form-select" id="subject" name="subject" required>
+                    <option value="">Bitte wählen …</option>
+                    <option>Steildacharbeiten</option>
+                    <option>Flachdacharbeiten</option>
+                    <option>Fassadenbau</option>
+                    <option>Belichtungs-Systeme</option>
+                    <option>Klempnerarbeiten</option>
+                    <option>Trockenbau</option>
+                    <option>Gerüstbau</option>
+                    <option>Sturmschaden / Notdienst</option>
+                    <option>Kostenloser Vor-Ort-Termin</option>
+                    <option>Sonstiges</option>
+                  </select>
+                </div>
+                <div class="form-group full">
+                  <label class="form-label" for="message">Nachricht <span>*</span></label>
+                  <textarea class="form-textarea" id="message" name="message" rows="4"
+                    placeholder="Beschreiben Sie Ihr Anliegen …" required></textarea>
+                </div>
+                <div class="form-group full">
+                  <label class="form-label">Fotos / Dokumente hochladen</label>
+                  <div class="upload-zone" id="uploadZone">
+                    <div class="upload-icon">📎</div>
+                    <div class="upload-title">Dateien hierher ziehen oder klicken</div>
+                    <div class="upload-sub">Bilder (JPG, PNG), PDFs bis 10 MB –
+                      <span id="uploadBrowse">Durchsuchen</span>
+                    </div>
+                    <input class="upload-input" type="file" id="fileInput"
+                      accept="image/*,.pdf" multiple />
+                  </div>
+                  <div class="upload-files" id="uploadedFiles"></div>
+                </div>
+                <div class="form-check">
+                  <input type="checkbox" id="privacy" name="privacy" required />
+                  <label for="privacy">
+                    Ich habe die <a href="#">Datenschutzerklärung</a> gelesen und
+                    bin mit der Verarbeitung meiner Daten einverstanden. <span style="color:var(--clr-primary)">*</span>
+                  </label>
+                </div>
+                <button type="submit" class="form-submit">
+                  <span>Nachricht senden</span>
+                  <span>✈️</span>
+                </button>
+              </div>
+            </form>
+          </div>
+          <div class="form-success" id="formSuccess">
+            <div class="form-success-icon">✅</div>
+            <h3>Vielen Dank!</h3>
+            <p>Ihre Nachricht wurde erfolgreich gesendet.<br/>Wir melden uns so schnell wie möglich bei Ihnen!</p>
+          </div>
+          </div><!-- /tab-panel message -->
+
+          <!-- Tab 2: Anfrage-Konfigurator -->
+          <div class="tab-panel" id="tab-konfigurator">
+            <div id="konfig-wizard">
+              <!-- Progress -->
+              <div class="konfig-progress">
+                <div class="konfig-progress-step active"></div>
+                <div class="konfig-progress-step"></div>
+                <div class="konfig-progress-step"></div>
+                <div class="konfig-progress-step"></div>
+              </div>
+              <div class="konfig-step-label" id="konfig-step-label">Schritt <span>1</span> von 4</div>
+
+              <!-- Schritt 1: Leistung wählen -->
+              <div class="konfig-step active">
+                <div class="form-title" style="margin-bottom:16px">Welche Leistung benötigen Sie?</div>
+                <div class="konfig-options">
+                  <div class="konfig-option" data-value="Steildacharbeiten">
+                    <span class="konfig-option-icon">🏠</span>Steildach
+                  </div>
+                  <div class="konfig-option" data-value="Flachdacharbeiten">
+                    <span class="konfig-option-icon">🏢</span>Flachdach
+                  </div>
+                  <div class="konfig-option" data-value="Fassadenbau">
+                    <span class="konfig-option-icon">🧱</span>Fassade
+                  </div>
+                  <div class="konfig-option" data-value="Klempnerarbeiten">
+                    <span class="konfig-option-icon">🔧</span>Klempner
+                  </div>
+                  <div class="konfig-option" data-value="Notdienst / Sturmschaden">
+                    <span class="konfig-option-icon">🚨</span>Notdienst
+                  </div>
+                  <div class="konfig-option" data-value="Sonstiges">
+                    <span class="konfig-option-icon">⭐</span>Sonstiges
+                  </div>
+                </div>
+              </div>
+
+              <!-- Schritt 2: Projektdetails -->
+              <div class="konfig-step">
+                <div class="form-title" style="margin-bottom:16px">Projektdetails</div>
+                <label class="form-label" style="display:block;margin-bottom:6px">Ungefähre Fläche</label>
+                <div class="konfig-slider-wrap">
+                  <input class="konfig-slider" type="range" id="konfig-flaeche"
+                    min="10" max="500" value="80" step="5" />
+                  <div class="konfig-slider-labels"><span>10 m²</span><span>500 m²</span></div>
+                  <div><span class="konfig-slider-value" id="konfig-flaeche-val">80 m²</span></div>
+                </div>
+                <label class="form-label" style="display:block;margin:18px 0 10px">Gewünschter Zeitrahmen <span style="color:var(--clr-primary)">*</span></label>
+                <div class="konfig-radios">
+                  <label class="konfig-radio-label">
+                    <input type="radio" name="zeitrahmen" value="sofort" /> So schnell wie möglich
+                  </label>
+                  <label class="konfig-radio-label">
+                    <input type="radio" name="zeitrahmen" value="1-3monate" /> In 1–3 Monaten
+                  </label>
+                  <label class="konfig-radio-label">
+                    <input type="radio" name="zeitrahmen" value="planung" /> Noch in der Planungsphase
+                  </label>
+                </div>
+                <label class="konfig-radio-label" style="margin-top:2px">
+                  <input type="checkbox" id="konfig-besichtigung" />
+                  Kostenlose Vor-Ort-Besichtigung gewünscht
+                </label>
+              </div>
+
+              <!-- Schritt 3: Kontaktdaten -->
+              <div class="konfig-step">
+                <div class="form-title" style="margin-bottom:16px">Ihre Kontaktdaten</div>
+                <div class="konfig-form-grid">
+                  <div class="konfig-form-group">
+                    <label for="konfig-name">Name <span style="color:var(--clr-primary)">*</span></label>
+                    <input type="text" id="konfig-name" placeholder="Ihr vollständiger Name" autocomplete="name" />
+                  </div>
+                  <div class="konfig-form-group">
+                    <label for="konfig-telefon">Telefon</label>
+                    <input type="tel" id="konfig-telefon" placeholder="0202 / …" autocomplete="tel" />
+                  </div>
+                </div>
+                <div class="konfig-form-grid">
+                  <div class="konfig-form-group">
+                    <label for="konfig-email">E-Mail <span style="color:var(--clr-primary)">*</span></label>
+                    <input type="email" id="konfig-email" placeholder="ihre@email.de" autocomplete="email" />
+                  </div>
+                  <div class="konfig-form-group">
+                    <label for="konfig-plz">PLZ / Ort</label>
+                    <input type="text" id="konfig-plz" placeholder="42xxx Wuppertal" autocomplete="postal-code" />
+                  </div>
+                </div>
+                <div class="konfig-form-group">
+                  <label for="konfig-termin">Wunschtermin (optional)</label>
+                  <input type="date" id="konfig-termin" />
+                </div>
+              </div>
+
+              <!-- Schritt 4: Zusammenfassung -->
+              <div class="konfig-step">
+                <div class="form-title" style="margin-bottom:16px">Ihre Zusammenfassung</div>
+                <div class="konfig-summary">
+                  <div class="konfig-summary-title">📋 Anfrage-Übersicht</div>
+                  <div id="konfig-summary-content"></div>
+                </div>
+                <p style="font-size:.82rem;color:var(--clr-muted);margin-top:8px">
+                  Mit dem Absenden stimmen Sie der Verarbeitung Ihrer Daten gemäß unserer
+                  <a href="#" style="color:var(--clr-primary)">Datenschutzerklärung</a> zu.
+                </p>
+              </div>
+
+              <!-- Navigation -->
+              <div class="konfig-nav">
+                <button class="konfig-btn-back" id="konfig-back" style="display:none">← Zurück</button>
+                <button class="konfig-btn-next" id="konfig-next">Weiter →</button>
+              </div>
+            </div><!-- /konfig-wizard -->
+
+            <!-- Erfolg-Meldung -->
+            <div class="konfig-success" id="konfig-success">
+              <div class="konfig-success-icon">✅</div>
+              <h3>Anfrage gesendet!</h3>
+              <p>Vielen Dank! Wir melden uns innerhalb von 24 Stunden<br/>mit einem unverbindlichen Angebot bei Ihnen.</p>
+            </div>
+          </div><!-- /tab-panel konfigurator -->
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FAQ ===================== -->
+  <section id="faq" style="background:#fff;">
+    <div class="container section-pad-sm">
+      <div style="max-width:800px;margin:0 auto;">
+        <div class="section-label" style="justify-content:center; margin-bottom:8px;">
+          Häufige Fragen
+        </div>
+        <h2 class="section-title" style="text-align:center;margin-bottom:40px;">
+          Häufig gestellte <span>Fragen</span>
+        </h2>
+
+        <details style="border:1px solid var(--clr-border);border-radius:var(--radius-md);margin-bottom:12px;padding:20px 24px;cursor:pointer;transition:var(--transition);">
+          <summary style="font-family:var(--font-head);font-weight:600;font-size:1rem;color:var(--clr-dark);list-style:none;display:flex;justify-content:space-between;align-items:center;">
+            Welche Dachdeckerleistungen bietet Schubert GbR in Wuppertal an?
+            <span style="font-size:1.4rem;color:var(--clr-primary);flex-shrink:0;margin-left:16px;">+</span>
+          </summary>
+          <p style="margin-top:14px;color:var(--clr-muted);line-height:1.75;font-size:.95rem;">
+            Schubert GbR bietet als Dachdeckermeisterbetrieb in Wuppertal folgende Leistungen: <strong>Steildacharbeiten</strong> (Neueindeckung, Sanierung, Reparatur), <strong>Flachdacharbeiten</strong> (Abdichtung, Dämmung), <strong>Fassadenbau</strong> (Klinker, Putz, Vinylit), <strong>Klempnerarbeiten</strong> (Dachrinnen, Fallrohre), <strong>Belichtungs-Systeme</strong> (Dachflächenfenster, Lichtkuppeln), <strong>Trockenbau</strong>, <strong>Gerüstbau</strong> sowie <strong>Notdienst</strong> bei Sturmschäden.
+          </p>
+        </details>
+
+        <details style="border:1px solid var(--clr-border);border-radius:var(--radius-md);margin-bottom:12px;padding:20px 24px;cursor:pointer;transition:var(--transition);">
+          <summary style="font-family:var(--font-head);font-weight:600;font-size:1rem;color:var(--clr-dark);list-style:none;display:flex;justify-content:space-between;align-items:center;">
+            Bieten Sie eine kostenlose Vor-Ort-Besichtigung an?
+            <span style="font-size:1.4rem;color:var(--clr-primary);flex-shrink:0;margin-left:16px;">+</span>
+          </summary>
+          <p style="margin-top:14px;color:var(--clr-muted);line-height:1.75;font-size:.95rem;">
+            Ja! Schubert GbR bietet eine <strong>kostenlose Vor-Ort-Besichtigung</strong> und ein unverbindliches Angebot an. Rufen Sie uns an unter <a href="tel:+49202628133" style="color:var(--clr-primary);font-weight:600;">0202 / 628133</a> oder nutzen Sie unser Kontaktformular – wir kommen zu Ihnen und begutachten Ihr Dach, Ihre Fassade oder Ihren Schaden direkt vor Ort.
+          </p>
+        </details>
+
+        <details style="border:1px solid var(--clr-border);border-radius:var(--radius-md);margin-bottom:12px;padding:20px 24px;cursor:pointer;transition:var(--transition);">
+          <summary style="font-family:var(--font-head);font-weight:600;font-size:1rem;color:var(--clr-dark);list-style:none;display:flex;justify-content:space-between;align-items:center;">
+            Wie schnell kommt der Notdienst bei Sturmschäden?
+            <span style="font-size:1.4rem;color:var(--clr-primary);flex-shrink:0;margin-left:16px;">+</span>
+          </summary>
+          <p style="margin-top:14px;color:var(--clr-muted);line-height:1.75;font-size:.95rem;">
+            Bei Sturmschäden und Dachnotfällen rücken wir <strong>schnellstmöglich</strong> aus. Rufen Sie unseren Notdienst direkt an: <a href="tel:+49202628133" style="color:var(--clr-primary);font-weight:600;">0202 / 628133</a> – wir sichern Ihr Dach und verhindern Folgeschäden, oft noch am gleichen Tag.
+          </p>
+        </details>
+
+        <details style="border:1px solid var(--clr-border);border-radius:var(--radius-md);margin-bottom:12px;padding:20px 24px;cursor:pointer;transition:var(--transition);">
+          <summary style="font-family:var(--font-head);font-weight:600;font-size:1rem;color:var(--clr-dark);list-style:none;display:flex;justify-content:space-between;align-items:center;">
+            Was kostet eine Dachsanierung in Wuppertal?
+            <span style="font-size:1.4rem;color:var(--clr-primary);flex-shrink:0;margin-left:16px;">+</span>
+          </summary>
+          <p style="margin-top:14px;color:var(--clr-muted);line-height:1.75;font-size:.95rem;">
+            Die Kosten hängen von Dachfläche, Material und Art der Schäden ab. Schubert GbR erstellt Ihnen nach einer <strong>kostenlosen Vor-Ort-Besichtigung</strong> ein transparentes, unverbindliches Angebot. Einfach anrufen (<a href="tel:+49202628133" style="color:var(--clr-primary);font-weight:600;">0202 / 628133</a>) oder das Kontaktformular nutzen.
+          </p>
+        </details>
+
+        <details style="border:1px solid var(--clr-border);border-radius:var(--radius-md);margin-bottom:12px;padding:20px 24px;cursor:pointer;transition:var(--transition);">
+          <summary style="font-family:var(--font-head);font-weight:600;font-size:1rem;color:var(--clr-dark);list-style:none;display:flex;justify-content:space-between;align-items:center;">
+            In welchen Städten ist Schubert GbR tätig?
+            <span style="font-size:1.4rem;color:var(--clr-primary);flex-shrink:0;margin-left:16px;">+</span>
+          </summary>
+          <p style="margin-top:14px;color:var(--clr-muted);line-height:1.75;font-size:.95rem;">
+            Hauptsächlich in <strong>Wuppertal</strong> (Elberfeld, Barmen, Vohwinkel u. a.) sowie in der gesamten Umgebung: <strong>Solingen, Remscheid, Velbert</strong> und weiteren Städten im Bergischen Land. Unsicher, ob wir zu Ihnen kommen? Einfach anrufen!
+          </p>
+        </details>
+
+        <details style="border:1px solid var(--clr-border);border-radius:var(--radius-md);margin-bottom:0;padding:20px 24px;cursor:pointer;transition:var(--transition);">
+          <summary style="font-family:var(--font-head);font-weight:600;font-size:1rem;color:var(--clr-dark);list-style:none;display:flex;justify-content:space-between;align-items:center;">
+            Ist Schubert GbR ein zertifizierter Meisterbetrieb?
+            <span style="font-size:1.4rem;color:var(--clr-primary);flex-shrink:0;margin-left:16px;">+</span>
+          </summary>
+          <p style="margin-top:14px;color:var(--clr-muted);line-height:1.75;font-size:.95rem;">
+            Ja. Schubert GbR wird von <strong>Dachdeckermeister Tim Schubert</strong> geführt und ist ein staatlich geprüfter, zertifizierter Fachbetrieb. Wir arbeiten ZVDH-konform und bieten auf alle Arbeiten eine <strong>Meistergewährleistung</strong>. Über 20 Jahre Erfahrung sprechen für sich.
+          </p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="nav-logo">
+            <div class="nav-logo-icon">🏠</div>
+            <div>
+              <div style="color:#fff;font-size:1rem">Schubert GbR</div>
+              <div style="font-size:.68rem;color:rgba(255,255,255,.5);font-weight:400">Dachdeckermeisterbetrieb</div>
+            </div>
+          </div>
+          <p>
+            Ihr zuverlässiger Partner für Dach, Fassade und Abdichtung in
+            Wuppertal und Umgebung. Meisterqualität seit über 20 Jahren.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4>Leistungen</h4>
+          <ul>
+            <li><a href="#leistungen">Steildacharbeiten</a></li>
+            <li><a href="#leistungen">Flachdacharbeiten</a></li>
+            <li><a href="#leistungen">Fassadenbau</a></li>
+            <li><a href="#leistungen">Klempnerarbeiten</a></li>
+            <li><a href="#leistungen">Trockenbau</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Unternehmen</h4>
+          <ul>
+            <li><a href="#ueber-uns">Über uns</a></li>
+            <li><a href="#firma">Die Firma</a></li>
+            <li><a href="#technik">Technik</a></li>
+            <li><a href="#partner">Partner</a></li>
+            <li><a href="#kontakt">Kontakt</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Kontakt</h4>
+          <ul>
+            <li><a href="tel:+49202628133">📞 0202 / 628133</a></li>
+            <li><a href="mailto:Firma-Schubert@hotmail.de">✉️ E-Mail</a></li>
+            <li><a href="#">📍 Winterbergstr. 3, Wuppertal</a></li>
+            <li><a href="#">📋 Impressum</a></li>
+            <li><a href="#">🔒 Datenschutz</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>© 2025 Schubert GbR · Dachdeckermeisterbetrieb · Wuppertal</div>
+        <div class="footer-bottom-links">
+          <a href="#">Impressum</a>
+          <a href="#">Datenschutz</a>
+          <a href="#">AGB</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================== CHATBOT WIDGET ===================== -->
+  <button id="chatbot-bubble" aria-label="Chat öffnen">
+    <span class="cb-icon-chat">💬</span>
+    <i class="cb-icon-close">✕</i>
+  </button>
+
+  <div id="chatbot-window" role="dialog" aria-label="Chat mit Schubert GbR">
+    <div class="cb-header">
+      <div class="cb-header-avatar">🏠</div>
+      <div class="cb-header-info">
+        <div class="cb-header-name">Schubert GbR – Assistent</div>
+        <div class="cb-header-status">
+          <span class="cb-status-dot"></span>
+          Online · Antwortet sofort
+        </div>
+      </div>
+    </div>
+    <div id="cb-messages"></div>
+    <div id="cb-quick-replies"></div>
+    <div class="cb-input-row">
+      <input id="cb-input" type="text" placeholder="Ihre Frage …" autocomplete="off" maxlength="300" />
+      <button id="cb-send" aria-label="Senden">➤</button>
+    </div>
+  </div>
+
+  <!-- ===================== JAVASCRIPT ===================== -->
+  <script>
+  // ── 1. NAVIGATION SCROLL ──────────────────────────────────
+  const nav = document.getElementById('mainNav');
+  window.addEventListener('scroll', () => {
+    nav.classList.toggle('scrolled', window.scrollY > 40);
+  });
+
+  // ── 2. HAMBURGER MENU ────────────────────────────────────
+  const hamburger  = document.getElementById('hamburger');
+  const mobileMenu = document.getElementById('mobileMenu');
+  const mobileClose = document.getElementById('mobileClose');
+  hamburger.addEventListener('click', () => mobileMenu.classList.add('open'));
+  mobileClose.addEventListener('click', () => mobileMenu.classList.remove('open'));
+  document.querySelectorAll('.mm-link').forEach(l => {
+    l.addEventListener('click', () => mobileMenu.classList.remove('open'));
+  });
+
+  // ── 3. PARALLAX HERO BACKGROUND ──────────────────────────
+  const parallaxBg = document.getElementById('parallaxBg');
+  window.addEventListener('scroll', () => {
+    const y = window.scrollY;
+    if (parallaxBg) {
+      parallaxBg.style.transform = `translateY(${y * 0.45}px)`;
+    }
+  }, { passive: true });
+
+  // ── 4. THREE.JS PARTICLE FIELD ───────────────────────────
+  (function initThree() {
+    const canvas = document.getElementById('hero-canvas');
+    if (!canvas || !window.THREE) return;
+
+    const renderer = new THREE.WebGLRenderer({ canvas, alpha: true, antialias: true });
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+    renderer.setSize(window.innerWidth, window.innerHeight);
+
+    const scene  = new THREE.Scene();
+    const camera = new THREE.PerspectiveCamera(60, window.innerWidth / window.innerHeight, 0.1, 1000);
+    camera.position.z = 5;
+
+    // Particle geometry
+    const count = 1200;
+    const positions = new Float32Array(count * 3);
+    for (let i = 0; i < count * 3; i++) {
+      positions[i] = (Math.random() - 0.5) * 20;
+    }
+    const geo = new THREE.BufferGeometry();
+    geo.setAttribute('position', new THREE.BufferAttribute(positions, 3));
+    const mat = new THREE.PointsMaterial({
+      color: 0xffffff,
+      size: 0.032,
+      transparent: true,
+      opacity: 0.55,
+      sizeAttenuation: true
+    });
+    const particles = new THREE.Points(geo, mat);
+    scene.add(particles);
+
+    // Floating geometric shapes
+    const shapes = [];
+    const shapeGeos = [
+      new THREE.TetrahedronGeometry(0.22),
+      new THREE.OctahedronGeometry(0.18),
+      new THREE.IcosahedronGeometry(0.15),
+    ];
+    const shapeMat = new THREE.MeshBasicMaterial({
+      color: 0xffffff,
+      wireframe: true,
+      transparent: true,
+      opacity: 0.15
+    });
+    for (let i = 0; i < 12; i++) {
+      const mesh = new THREE.Mesh(
+        shapeGeos[i % 3],
+        shapeMat.clone()
+      );
+      mesh.position.set(
+        (Math.random() - 0.5) * 14,
+        (Math.random() - 0.5) * 8,
+        (Math.random() - 0.5) * 4
+      );
+      mesh.userData = {
+        rotX: (Math.random() - 0.5) * 0.01,
+        rotY: (Math.random() - 0.5) * 0.015,
+        floatSpeed: 0.003 + Math.random() * 0.005,
+        floatAmp: 0.3 + Math.random() * 0.4,
+        floatOffset: Math.random() * Math.PI * 2,
+        initY: mesh.position.y
+      };
+      scene.add(mesh);
+      shapes.push(mesh);
+    }
+
+    // Mouse parallax
+    let mouseX = 0, mouseY = 0;
+    document.addEventListener('mousemove', e => {
+      mouseX = (e.clientX / window.innerWidth  - 0.5) * 0.8;
+      mouseY = (e.clientY / window.innerHeight - 0.5) * 0.5;
+    });
+
+    // Resize
+    window.addEventListener('resize', () => {
+      camera.aspect = window.innerWidth / window.innerHeight;
+      camera.updateProjectionMatrix();
+      renderer.setSize(window.innerWidth, window.innerHeight);
+    });
+
+    let t = 0;
+    function animate() {
+      requestAnimationFrame(animate);
+      t += 0.012;
+
+      particles.rotation.y  += 0.0005;
+      particles.rotation.x  += 0.0002;
+
+      camera.position.x += (mouseX - camera.position.x) * 0.04;
+      camera.position.y += (-mouseY - camera.position.y) * 0.04;
+      camera.lookAt(scene.position);
+
+      shapes.forEach(s => {
+        s.rotation.x += s.userData.rotX;
+        s.rotation.y += s.userData.rotY;
+        s.position.y  = s.userData.initY +
+          Math.sin(t * s.userData.floatSpeed * 100 + s.userData.floatOffset) * s.userData.floatAmp * 0.05;
+      });
+
+      renderer.render(scene, camera);
+    }
+    animate();
+  })();
+
+  // ── 5. SCROLL REVEAL ──────────────────────────────────────
+  const reveals = document.querySelectorAll('.reveal, .reveal-left, .reveal-right, .reveal-scale');
+  const revealObs = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('visible');
+        revealObs.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.12 });
+  reveals.forEach(r => revealObs.observe(r));
+
+  // ── 6. CAROUSEL ──────────────────────────────────────────
+  (function initCarousel() {
+    const track  = document.getElementById('carouselTrack');
+    const prev   = document.getElementById('carouselPrev');
+    const next   = document.getElementById('carouselNext');
+    const dotsWrap = document.getElementById('carouselDots');
+    if (!track) return;
+
+    const slides = track.querySelectorAll('.carousel-slide');
+    let current  = 0;
+    let autoTimer;
+
+    // Build dots
+    slides.forEach((_, i) => {
+      const d = document.createElement('div');
+      d.className = 'c-dot' + (i === 0 ? ' active' : '');
+      d.addEventListener('click', () => goTo(i));
+      dotsWrap.appendChild(d);
+    });
+
+    function goTo(idx) {
+      slides[current].querySelector('.carousel-slide-img').style.transform = '';
+      current = (idx + slides.length) % slides.length;
+      track.style.transform = `translateX(-${current * 100}%)`;
+      dotsWrap.querySelectorAll('.c-dot').forEach((d, i) => {
+        d.classList.toggle('active', i === current);
+      });
+      // Ken Burns
+      const img = slides[current].querySelector('.carousel-slide-img');
+      img.style.transform = 'scale(1.06)';
+      setTimeout(() => { img.style.transform = ''; }, 100);
+    }
+
+    function startAuto() {
+      autoTimer = setInterval(() => goTo(current + 1), 5000);
+    }
+    function stopAuto() { clearInterval(autoTimer); }
+
+    prev.addEventListener('click', () => { stopAuto(); goTo(current - 1); startAuto(); });
+    next.addEventListener('click', () => { stopAuto(); goTo(current + 1); startAuto(); });
+
+    // Touch swipe
+    let startX = 0;
+    track.addEventListener('touchstart', e => { startX = e.touches[0].clientX; }, { passive: true });
+    track.addEventListener('touchend',   e => {
+      const dx = e.changedTouches[0].clientX - startX;
+      if (Math.abs(dx) > 50) { stopAuto(); goTo(current + (dx < 0 ? 1 : -1)); startAuto(); }
+    });
+
+    goTo(0);
+    startAuto();
+  })();
+
+  // ── 7. FILE UPLOAD ────────────────────────────────────────
+  (function initUpload() {
+    const zone   = document.getElementById('uploadZone');
+    const input  = document.getElementById('fileInput');
+    const browse = document.getElementById('uploadBrowse');
+    const list   = document.getElementById('uploadedFiles');
+    if (!zone) return;
+
+    let files = [];
+
+    function render() {
+      list.innerHTML = '';
+      files.forEach((f, i) => {
+        const item = document.createElement('div');
+        item.className = 'upload-file-item';
+        item.innerHTML = `
+          <span class="upload-file-name">📄 ${f.name} (${(f.size/1024).toFixed(1)} KB)</span>
+          <button class="upload-file-remove" data-i="${i}" type="button">✕</button>
+        `;
+        list.appendChild(item);
+      });
+      list.querySelectorAll('.upload-file-remove').forEach(btn => {
+        btn.addEventListener('click', () => {
+          files.splice(+btn.dataset.i, 1);
+          render();
+        });
+      });
+    }
+
+    function addFiles(newFiles) {
+      for (const f of newFiles) {
+        if (f.size <= 10 * 1024 * 1024) files.push(f);
+      }
+      render();
+    }
+
+    zone.addEventListener('click', () => input.click());
+    browse.addEventListener('click', e => { e.stopPropagation(); input.click(); });
+    input.addEventListener('change', () => { addFiles(input.files); input.value = ''; });
+
+    zone.addEventListener('dragover', e => { e.preventDefault(); zone.classList.add('dragover'); });
+    zone.addEventListener('dragleave', () => zone.classList.remove('dragover'));
+    zone.addEventListener('drop', e => {
+      e.preventDefault();
+      zone.classList.remove('dragover');
+      addFiles(e.dataTransfer.files);
+    });
+  })();
+
+  // ── 8. FORM SUBMIT ────────────────────────────────────────
+  document.getElementById('theForm')?.addEventListener('submit', function(e) {
+    e.preventDefault();
+    const btn = this.querySelector('.form-submit');
+    btn.textContent = '⏳ Wird gesendet …';
+    btn.disabled = true;
+
+    // Simulate send
+    setTimeout(() => {
+      document.getElementById('contactForm').style.display = 'none';
+      document.getElementById('formSuccess').style.display  = 'block';
+    }, 1600);
+  });
+
+  // ── 9. 3D TILT on Leistung Cards ─────────────────────────
+  document.querySelectorAll('.leistung-card').forEach(card => {
+    card.addEventListener('mousemove', e => {
+      const rect = card.getBoundingClientRect();
+      const x = (e.clientX - rect.left) / rect.width  - 0.5;
+      const y = (e.clientY - rect.top)  / rect.height - 0.5;
+      card.style.transform = `
+        translateY(-8px)
+        perspective(1000px)
+        rotateX(${-y * 8}deg)
+        rotateY(${x * 8}deg)
+      `;
+    });
+    card.addEventListener('mouseleave', () => {
+      card.style.transform = '';
+    });
+  });
+
+  // ── 10. SMOOTH ANCHOR SCROLL ─────────────────────────────
+  document.querySelectorAll('a[href^="#"]').forEach(a => {
+    a.addEventListener('click', e => {
+      const id = a.getAttribute('href').slice(1);
+      const el = document.getElementById(id);
+      if (el) {
+        e.preventDefault();
+        el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    });
+  });
+
+  // ── 11. FORM TABS ────────────────────────────────────────
+  (function initFormTabs() {
+    const tabs   = document.querySelectorAll('.form-tab');
+    const panels = document.querySelectorAll('.tab-panel');
+    if (!tabs.length) return;
+
+    tabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        tabs.forEach(t => t.classList.remove('active'));
+        panels.forEach(p => p.classList.remove('active'));
+        tab.classList.add('active');
+        const panel = document.getElementById('tab-' + tab.dataset.tab);
+        if (panel) panel.classList.add('active');
+      });
+    });
+  })();
+
+  // ── 13. ANFRAGE-KONFIGURATOR ──────────────────────────────
+  (function initKonfigurator() {
+    const wizardEl = document.getElementById('konfig-wizard');
+    if (!wizardEl) return;
+
+    let currentStep = 1;
+    const totalSteps = 4;
+    const wizardData = {
+      leistung: '', flaeche: 80, zeitrahmen: '',
+      besichtigung: false, name: '', telefon: '',
+      email: '', plz: '', termin: ''
+    };
+
+    // Option-Kacheln
+    document.querySelectorAll('.konfig-option').forEach(opt => {
+      opt.addEventListener('click', () => {
+        opt.closest('.konfig-options')
+          .querySelectorAll('.konfig-option')
+          .forEach(o => o.classList.remove('selected'));
+        opt.classList.add('selected');
+        wizardData.leistung = opt.dataset.value;
+      });
+    });
+
+    // Flächen-Slider
+    const slider    = document.getElementById('konfig-flaeche');
+    const sliderVal = document.getElementById('konfig-flaeche-val');
+    if (slider) {
+      slider.addEventListener('input', () => {
+        wizardData.flaeche = slider.value;
+        sliderVal.textContent = slider.value + ' m²';
+      });
+    }
+
+    function updateProgress() {
+      document.querySelectorAll('.konfig-progress-step').forEach((s, i) => {
+        s.classList.remove('done', 'active');
+        if (i + 1 < currentStep)  s.classList.add('done');
+        if (i + 1 === currentStep) s.classList.add('active');
+      });
+      const lbl = document.getElementById('konfig-step-label');
+      if (lbl) lbl.innerHTML = 'Schritt <span>' + currentStep + '</span> von ' + totalSteps;
+    }
+
+    function showStep(n) {
+      document.querySelectorAll('.konfig-step').forEach((s, i) => {
+        s.classList.toggle('active', i + 1 === n);
+      });
+      const backBtn = document.getElementById('konfig-back');
+      const nextBtn = document.getElementById('konfig-next');
+      if (backBtn) backBtn.style.display = n === 1 ? 'none' : '';
+      if (nextBtn) nextBtn.textContent   = n === totalSteps ? '✈️  Anfrage absenden' : 'Weiter →';
+      if (n === totalSteps) buildSummary();
+      updateProgress();
+    }
+
+    function buildSummary() {
+      const el = document.getElementById('konfig-summary-content');
+      if (!el) return;
+      const zeitMap = {
+        'sofort':    'So schnell wie möglich',
+        '1-3monate': '1–3 Monate',
+        'planung':   'Noch in Planung'
+      };
+      const rows = [
+        ['Leistung',       wizardData.leistung  || '–'],
+        ['Fläche',         wizardData.flaeche + ' m²'],
+        ['Zeitrahmen',     zeitMap[wizardData.zeitrahmen] || '–'],
+        ['Vor-Ort-Termin', wizardData.besichtigung ? 'Ja, gewünscht' : 'Nein'],
+        ['Name',           wizardData.name    || '–'],
+        ['Telefon',        wizardData.telefon || '–'],
+        ['E-Mail',         wizardData.email   || '–'],
+        ['PLZ / Ort',      wizardData.plz     || '–'],
+      ];
+      if (wizardData.termin) rows.push(['Wunschtermin', wizardData.termin]);
+      el.innerHTML = rows.map(([k, v]) =>
+        '<div class="konfig-summary-row">' +
+          '<span class="konfig-summary-key">' + k + '</span>' +
+          '<span class="konfig-summary-val">' + v + '</span>' +
+        '</div>'
+      ).join('');
+    }
+
+    function validate() {
+      if (currentStep === 1) {
+        if (!wizardData.leistung) {
+          alert('Bitte wählen Sie eine Leistung aus.');
+          return false;
+        }
+      }
+      if (currentStep === 2) {
+        const zt = document.querySelector('input[name="zeitrahmen"]:checked');
+        if (!zt) { alert('Bitte wählen Sie einen Zeitrahmen.'); return false; }
+        wizardData.zeitrahmen    = zt.value;
+        wizardData.besichtigung  = document.getElementById('konfig-besichtigung')?.checked || false;
+      }
+      if (currentStep === 3) {
+        wizardData.name    = document.getElementById('konfig-name')?.value.trim()    || '';
+        wizardData.telefon = document.getElementById('konfig-telefon')?.value.trim() || '';
+        wizardData.email   = document.getElementById('konfig-email')?.value.trim()   || '';
+        wizardData.plz     = document.getElementById('konfig-plz')?.value.trim()     || '';
+        wizardData.termin  = document.getElementById('konfig-termin')?.value.trim()  || '';
+        if (!wizardData.name || !wizardData.email) {
+          alert('Bitte geben Sie Name und E-Mail-Adresse an.');
+          return false;
+        }
+      }
+      return true;
+    }
+
+    document.getElementById('konfig-next')?.addEventListener('click', () => {
+      if (!validate()) return;
+      if (currentStep < totalSteps) {
+        currentStep++;
+        showStep(currentStep);
+      } else {
+        const nextBtn = document.getElementById('konfig-next');
+        const backBtn = document.getElementById('konfig-back');
+        nextBtn.textContent = '⏳ Wird gesendet …';
+        nextBtn.disabled = true;
+        backBtn.disabled = true;
+        setTimeout(() => {
+          wizardEl.style.display = 'none';
+          document.getElementById('konfig-success').style.display = 'block';
+        }, 1600);
+      }
+    });
+
+    document.getElementById('konfig-back')?.addEventListener('click', () => {
+      if (currentStep > 1) { currentStep--; showStep(currentStep); }
+    });
+
+    showStep(1);
+  })();
+
+  // ── 14. CHATBOT ──────────────────────────────────────────
+  (function initChatbot() {
+    const bubble  = document.getElementById('chatbot-bubble');
+    const win     = document.getElementById('chatbot-window');
+    const msgBox  = document.getElementById('cb-messages');
+    const qrBox   = document.getElementById('cb-quick-replies');
+    const input   = document.getElementById('cb-input');
+    const sendBtn = document.getElementById('cb-send');
+    if (!bubble || !win) return;
+
+    let isOpen = false;
+
+    // ── Toggle ──
+    bubble.addEventListener('click', () => {
+      isOpen = !isOpen;
+      bubble.classList.toggle('open', isOpen);
+      win.classList.toggle('open', isOpen);
+      if (isOpen && msgBox.children.length === 0) startChat();
+      if (isOpen) input.focus();
+    });
+
+    // ── Render a message bubble ──
+    function addMsg(text, role) {
+      const wrap = document.createElement('div');
+      wrap.className = 'cb-msg ' + role;
+      if (role === 'bot') {
+        wrap.innerHTML = `
+          <div class="cb-msg-avatar">🏠</div>
+          <div class="cb-msg-bubble">${text}</div>`;
+      } else {
+        wrap.innerHTML = `
+          <div class="cb-msg-bubble">${text}</div>
+          <div class="cb-msg-avatar" style="background:linear-gradient(135deg,#64748B,#94a3b8)">👤</div>`;
+      }
+      msgBox.appendChild(wrap);
+      msgBox.scrollTop = msgBox.scrollHeight;
+    }
+
+    // ── Typing indicator ──
+    function showTyping() {
+      const wrap = document.createElement('div');
+      wrap.className = 'cb-msg bot cb-typing';
+      wrap.id = 'cb-typing';
+      wrap.innerHTML = `
+        <div class="cb-msg-avatar">🏠</div>
+        <div class="cb-msg-bubble">
+          <span class="cb-typing-dot"></span>
+          <span class="cb-typing-dot"></span>
+          <span class="cb-typing-dot"></span>
+        </div>`;
+      msgBox.appendChild(wrap);
+      msgBox.scrollTop = msgBox.scrollHeight;
+    }
+    function hideTyping() {
+      const t = document.getElementById('cb-typing');
+      if (t) t.remove();
+    }
+
+    // ── Bot replies (delayed) ──
+    function botReply(text, quickReplies) {
+      showTyping();
+      setTimeout(() => {
+        hideTyping();
+        addMsg(text, 'bot');
+        setQuickReplies(quickReplies || []);
+      }, 750);
+    }
+
+    // ── Quick reply buttons ──
+    function setQuickReplies(labels) {
+      qrBox.innerHTML = '';
+      labels.forEach(label => {
+        const btn = document.createElement('button');
+        btn.className = 'cb-qr';
+        btn.textContent = label;
+        btn.addEventListener('click', () => {
+          addMsg(label, 'user');
+          qrBox.innerHTML = '';
+          handleInput(label);
+        });
+        qrBox.appendChild(btn);
+      });
+    }
+
+    // ── Knowledge base ──
+    const KB = [
+      {
+        keys: ['telefon','anruf','anrufen','nummer','rufnummer','phone'],
+        reply: '📞 Rufen Sie uns gerne direkt an:<br><strong><a href="tel:+49202628133" style="color:var(--clr-primary)">0202 / 628133</a></strong><br>Wir freuen uns auf Ihren Anruf!',
+        qr: ['E-Mail', 'Notdienst', 'Termin anfragen']
+      },
+      {
+        keys: ['email','e-mail','mail','schreiben'],
+        reply: '✉️ Schreiben Sie uns:<br><strong><a href="mailto:Firma-Schubert@hotmail.de" style="color:var(--clr-primary)">Firma-Schubert@hotmail.de</a></strong><br>Wir antworten schnellstmöglich.',
+        qr: ['Telefon', 'Termin anfragen', 'Leistungen']
+      },
+      {
+        keys: ['adresse','standort','wo','anfahrt','wuppertal','winterberg','norrenberg'],
+        reply: '📍 Sie finden uns in Wuppertal:<br><strong>Winterbergstr. 3</strong><br>Lager: Norrenbergstr. 6a',
+        qr: ['Telefon', 'E-Mail', 'Öffnungszeiten']
+      },
+      {
+        keys: ['notdienst','sturm','sturmschaden','notfall','dringend','sofort','hilfe'],
+        reply: '🚨 <strong>Notdienst</strong><br>Bei Sturmschäden sind wir für Sie da!<br>Rufen Sie sofort an:<br><strong><a href="tel:+49202628133" style="color:var(--clr-primary)">0202 / 628133</a></strong>',
+        qr: ['Telefon', 'Adresse', 'Termin anfragen']
+      },
+      {
+        keys: ['leistung','leistungen','angebot','was macht','womit','service','anbieter'],
+        reply: '🏗️ <strong>Unsere Leistungen:</strong><br>🏠 Steildacharbeiten<br>🏢 Flachdacharbeiten<br>🧱 Fassadenbau<br>☀️ Belichtungs-Systeme<br>🔧 Klempnerarbeiten<br>🏗️ Trockenbau<br>🪜 Gerüstbau<br>⭐ Notdienst & Beratung',
+        qr: ['Steildach', 'Flachdach', 'Fassade', 'Klempner']
+      },
+      {
+        keys: ['steildach','ziegel','schiefer','geneigte','dachziegel','pfanne'],
+        reply: '🏠 <strong>Steildacharbeiten</strong><br>Neueindeckung, Sanierung und Reparatur geneigter Dächer – mit Ziegel, Schiefer oder Bitumen. Meisterhafte Ausführung mit Gewährleistung.',
+        qr: ['Angebot anfragen', 'Flachdach', 'Klempner']
+      },
+      {
+        keys: ['flachdach','flach','terrasse','garage','abdicht','bitumen'],
+        reply: '🏢 <strong>Flachdacharbeiten</strong><br>Professionelle Abdichtung und Dämmung von Flachdächern, Garagen und Terrassen – dauerhaft dicht und energieeffizient.',
+        qr: ['Angebot anfragen', 'Steildach', 'Termin anfragen']
+      },
+      {
+        keys: ['fassade','putz','vinylit','klinker','verkleidung','wand','außenwand'],
+        reply: '🧱 <strong>Fassadenbau</strong><br>Gestaltung und Sanierung mit Klinker, Putz, Vinylit-Paneelen und modernen Verkleidungssystemen. Witterungsschutz und Optik in einem.',
+        qr: ['Angebot anfragen', 'Steildach', 'Termin anfragen']
+      },
+      {
+        keys: ['klempner','rinne','dachrinne','fallrohr','blech','kupfer','zink'],
+        reply: '🔧 <strong>Klempnerarbeiten</strong><br>Dachrinnen, Fallrohre, Blecharbeiten und Verwahrungen in Kupfer, Zink oder Aluminium – fachgerecht und langlebig.',
+        qr: ['Angebot anfragen', 'Steildach', 'Telefon']
+      },
+      {
+        keys: ['trockenbau','gips','decke','innenwand','dachausbau','innenausbau'],
+        reply: '🏗️ <strong>Trockenbau</strong><br>Innenwände, Decken, Dachausbau und Dämmung in Trockenbauweise – schnell, sauber und präzise.',
+        qr: ['Angebot anfragen', 'Termin anfragen', 'Leistungen']
+      },
+      {
+        keys: ['gerüst','gerüstbau','gerüste','scaffold'],
+        reply: '🪜 <strong>Gerüstbau</strong><br>Auf- und Abbau von Arbeitsgerüsten für alle Gebäudetypen – sicher, normgerecht und nach Bedarf.',
+        qr: ['Angebot anfragen', 'Telefon', 'Leistungen']
+      },
+      {
+        keys: ['dachfenster','velux','licht','kuppel','gaube','belichtung','fenster'],
+        reply: '☀️ <strong>Belichtungs-Systeme</strong><br>Dachflächenfenster, Lichtkuppeln und Gauben für mehr natürliches Licht und Wohnkomfort – professionell eingebaut.',
+        qr: ['Angebot anfragen', 'Termin anfragen', 'Telefon']
+      },
+      {
+        keys: ['termin','besichtigung','vor ort','termin','besuch','kommen','schauen'],
+        reply: '📅 <strong>Kostenlose Vor-Ort-Besichtigung</strong><br>Gerne schauen wir uns Ihr Projekt an!<br>Füllen Sie unser Kontaktformular aus oder rufen Sie an:<br><a href="tel:+49202628133" style="color:var(--clr-primary)">0202 / 628133</a>',
+        qr: ['Zum Kontaktformular', 'Telefon', 'E-Mail']
+      },
+      {
+        keys: ['preis','kosten','was kostet','wie teuer','angebot'],
+        reply: '💶 <strong>Kostenloses Angebot</strong><br>Die Kosten hängen vom Projekt ab. Wir erstellen Ihnen gerne ein <strong>unverbindliches Angebot</strong> nach einer kostenlosen Besichtigung.<br>Einfach anrufen oder das Formular nutzen!',
+        qr: ['Zum Kontaktformular', 'Telefon', 'Termin anfragen']
+      },
+      {
+        keys: ['öffnungszeiten','wann','erreichbar','zeiten','büro','sprechzeit'],
+        reply: '🕐 <strong>Erreichbarkeit</strong><br>Werktags: <strong>Mo–Fr 7:00–17:00 Uhr</strong><br>📞 <a href="tel:+49202628133" style="color:var(--clr-primary)">0202 / 628133</a><br>Bei Notfällen jederzeit!',
+        qr: ['Telefon', 'E-Mail', 'Notdienst']
+      },
+      {
+        keys: ['erfahrung','seit wann','wie lange','jahre','meister','meisterbetrieb','zertifikat'],
+        reply: '🎓 <strong>Über uns</strong><br>Schubert GbR ist ein staatlich geprüfter Dachdeckermeisterbetrieb mit über <strong>20 Jahren Erfahrung</strong> in Wuppertal. Qualität und Zuverlässigkeit sind unsere Grundwerte.',
+        qr: ['Leistungen', 'Telefon', 'Termin anfragen']
+      },
+      {
+        keys: ['partner','kooperation','empfehlung','klempner-partner','heizung'],
+        reply: '🤝 <strong>Netzwerk-Partner</strong><br>Wir arbeiten mit bewährten Fachbetrieben zusammen:<br>🔧 Kanal Viehweger (Rohr & Kanal)<br>🏭 Kunzelmann (Schornsteinfeger)<br>🌡️ alecke GmbH (Heizung/Sanitär)<br>🖌️ Besser Schmitz (Maler)',
+        qr: ['Leistungen', 'Telefon', 'Termin anfragen']
+      },
+      {
+        keys: ['danke','vielen dank','super','toll','prima','ok','alles klar','tschüss','tschuss','auf wiedersehen','bye'],
+        reply: '😊 Gerne! Wenn Sie weitere Fragen haben, stehe ich jederzeit zur Verfügung. Auf Wiedersehen! 👋',
+        qr: ['Telefon', 'E-Mail', 'Leistungen']
+      },
+      {
+        keys: ['kontaktformular','formular','anfrage','schicken'],
+        reply: '📬 Nutzen Sie gerne unser <strong>Kontaktformular</strong> weiter unten auf der Seite. Sie können auch den <strong>Anfrage-Konfigurator</strong> verwenden – Schritt für Schritt zu Ihrem Angebot!',
+        qr: ['Zum Kontaktformular', 'Telefon', 'Leistungen']
+      }
+    ];
+
+    const FALLBACK = 'Gute Frage! Dazu kann ich Ihnen gerne weiterhelfen. Schreiben Sie uns oder rufen Sie direkt an:<br>📞 <a href="tel:+49202628133" style="color:var(--clr-primary)">0202 / 628133</a>';
+
+    function handleInput(text) {
+      const t = text.toLowerCase().trim();
+
+      // Special: scroll to contact form
+      if (t.includes('zum kontaktformular') || t.includes('formular')) {
+        setTimeout(() => {
+          const el = document.getElementById('kontakt');
+          if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }, 400);
+        botReply('Ich scrolle Sie direkt zum Kontaktformular! 📬', ['Leistungen', 'Telefon', 'Notdienst']);
+        return;
+      }
+
+      // Match knowledge base
+      for (const entry of KB) {
+        if (entry.keys.some(k => t.includes(k))) {
+          botReply(entry.reply, entry.qr);
+          return;
+        }
+      }
+      botReply(FALLBACK, ['Leistungen', 'Telefon', 'Termin anfragen', 'Notdienst']);
+    }
+
+    // ── Send ──
+    function send() {
+      const text = input.value.trim();
+      if (!text) return;
+      addMsg(text, 'user');
+      input.value = '';
+      qrBox.innerHTML = '';
+      handleInput(text);
+    }
+
+    sendBtn.addEventListener('click', send);
+    input.addEventListener('keydown', e => { if (e.key === 'Enter') send(); });
+
+    // ── Initial greeting ──
+    function startChat() {
+      setTimeout(() => {
+        botReply(
+          '👋 Hallo! Ich bin der Assistent von <strong>Schubert GbR</strong>.<br>Wie kann ich Ihnen helfen?',
+          ['Leistungen', 'Termin anfragen', 'Telefon', 'Notdienst']
+        );
+      }, 300);
+    }
+  })();
+  </script>
+</body>
+</html>
